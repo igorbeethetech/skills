@@ -13,6 +13,7 @@ output/
 *.json
 !**/SKILL.md
 !skills/*/package.json
+!skills/*/assets/**/*.json
 
 # Render outputs of skills that generate media
 .frames/

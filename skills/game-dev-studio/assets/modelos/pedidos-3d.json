@@ -1,0 +1,9 @@
+{
+  "_config": {"servico": "", "modelo_e_versao": "", "textura": "2K", "pbr": true},
+  "_estilo": "bloco de estilo do projeto, idêntico em todos os pedidos",
+  "_negativo": "photorealistic, text, letters, base, pedestal, hand, character, multiple objects",
+  "exemplo-comum-v1": {
+    "tarefa": "", "faces": 8000, "texto": "", "negativo_extra": "",
+    "custo": null, "situacao": "pendente | aproveitada | recusada", "motivo": ""
+  }
+}
