@@ -22,7 +22,7 @@ It complements [`game-dev-studio`](../game-dev-studio/): that skill runs the pro
 | Textures and materials | `references/10-texturas.md` |
 | Sprites, pixel art and 2D | `references/11-sprites-2d.md` |
 | Audio | `references/12-audio.md` |
-| 31 experiments with pass criteria | `references/13-experimentos.md` |
+| 33 experiments with pass criteria | `references/13-experimentos.md` |
 | Sources and how each was read | `references/fontes.md` |
 
 `SKILL.md` is a router: it maps a symptom ("clothes stretch", "render looks grey", "sprite flickers") to the guide that explains the cause and the fix.
@@ -44,7 +44,7 @@ python scripts/score_render.py --render shot.png --referencia target.png --lado-
 
 ## Status
 
-- The techniques come from a study of posts, articles and talks (December 2026). **Almost none has been tested in a game by the author of this skill.** Each one is a hypothesis with a source and a pass criterion; all 31 experiments start as "to test".
+- The techniques come from a study of posts, articles and talks (December 2026). **Almost none has been tested in a game by the author of this skill.** Each one is a hypothesis with a source and a pass criterion; all 33 experiments start as "to test".
 - The audio guide is the thinnest, for lack of good sources.
 
 ## License

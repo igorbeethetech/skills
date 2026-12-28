@@ -21,7 +21,27 @@ Para quadrúpedes: cada pata apoiada enquanto o corpo passa por cima dela, ergui
 3. **O agente recria o movimento no rig**, em tempo real.
 4. **Lado a lado com o vídeo.** Aponte partes específicas para corrigir. A qualidade não sai de primeira.
 
-Também dá para filmar você mesmo fazendo o movimento e usar como referência.
+Também dá para filmar você mesmo fazendo o movimento e usar como referência. O condz sugere gravar uma pessoa andando de lado com o celular, para testar sem pagar vídeo, mas avisa que ainda não testou.
+
+### O fluxo completo, etapa por etapa
+
+O condz detalhou num artigo o fluxo que testou no jogo dele. A ideia veio de alguém da fal; ele relata resultado em 10 minutos no primeiro teste.
+
+| Etapa | Ferramenta | O que sai | O que pedir |
+|---|---|---|---|
+| Modelo | Tripo | O personagem em 3D | Corpo inteiro, braços abertos a 45 graus, mãos vazias. Arma, bolsa e capa em arquivos separados |
+| Imagem | Nano Banana 3 | O personagem com o esqueleto desenhado por cima | De perfil, fundo liso, um ponto em cada junta e uma linha ligando os pontos |
+| Vídeo | Muse 2 (a sugestão original era Kling 4) | Alguns segundos do movimento | Câmera parada, corpo inteiro no quadro do começo ao fim, um movimento só |
+| Animação | Agente de código | O movimento aplicado nos ossos do modelo | Medir as juntas quadro a quadro, achar o ciclo que se repete e aplicar no esqueleto |
+
+- **Por que o esqueleto desenhado funciona.** Os pontos marcam ombro, cotovelo, quadril, joelho e pé. Com eles o agente mede onde cada junta está em cada quadro, em vez de adivinhar pela silhueta.
+- **Comece por andar e correr.** Golpe e virada são mais difíceis por vídeo: o corpo sai do perfil e uma perna esconde a outra. Para esses, as poses-chave da Rota A costumam ser o caminho mais curto.
+- **Custo antes de gerar.** O agente diz quantas imagens e vídeos vai gerar e quanto custa, e espera o ok.
+- **Guarde a animação antiga.** Deixe uma chave no jogo para alternar entre a antiga e a nova. Dá para comparar as duas jogando e voltar atrás se piorar.
+- **Conferência.** O pé apoiado escorrega ou afunda no chão? Algum osso pula de um quadro para o outro? Braço, perna ou roupa se atravessam? Peça 8 quadros do ciclo, de lado e de frente.
+- **Conexão.** O artigo traz os comandos para ligar a fal e o Tripo ao Claude Code por MCP. Confira os endereços na documentação de cada serviço antes de rodar.
+
+Custos relatados na fal em 27/12/2026 (confira antes de prometer): imagem no Nano Banana 3, perto de US$ 0,05; 5 segundos no Muse 2, US$ 0,20; 5 segundos no Kling 4 em 1080p, US$ 1,18; esqueleto pronto no modelo pela Meshy, US$ 0,80. O Tripo tem plano grátis com limite; antes de vender o jogo, confira se o plano libera uso comercial.
 
 ### Primeiro quadro seguro
 
@@ -85,5 +105,7 @@ Marque toda falha. Se a `game-dev-studio` estiver disponível, o `motion_metrics
 | Loop dá tranco | Último quadro diferente do primeiro | Igualar quadros; medir a diferença |
 | Cabeça aponta para o céu no salto | Inclinações de peito, pescoço e cabeça se somam | Pescoço compensa o peito |
 | Clipes sumiram na engine | Exportação sem faixas NLA | Exportar como NLA e reimportar para conferir |
+| Golpe ou virada copiados do vídeo saem errados | O corpo sai do perfil e uma perna esconde a outra | Começar por andar e correr; golpes por poses-chave (Rota A) |
+| Animação nova piorou e não há como comparar | A antiga foi sobrescrita | Guardar a antiga e alternar por uma chave no jogo |
 | Vídeo de referência anda pela tela | Prompt sem trava de câmera e de posição | Regras de prompt acima |
 | Membro sai do quadro no vídeo | Pose inicial perto da borda | Primeiro quadro seguro |

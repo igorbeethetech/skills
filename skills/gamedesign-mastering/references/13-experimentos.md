@@ -24,6 +24,8 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 9 | Clipes por código com limites de junta e IK nos pés | Números da verificação dentro do limite definido | A testar |
 | 10 | Prompt de vídeo com câmera e posição travadas | Personagem não anda nem gira no quadro | A testar |
 | 31 | Camada de dedos do Handcraft num personagem com arma ou ferramenta na mão | Nenhum dedo atravessa o cabo nos quadros amostrados e a animação do braço não muda | A testar |
+| 32 | Fluxo por vídeo ponta a ponta numa caminhada: modelo, imagem com esqueleto, vídeo, agente | Passa nas três conferências (pé, salto de osso, partes se atravessando) em 8 quadros de lado e de frente; custo real perto do relatado | A testar |
+| 33 | Vídeo de celular de uma pessoa andando de lado como referência | Passa no teste 5 sem custo de vídeo | A testar |
 
 ## VFX e game feel
 
@@ -67,4 +69,4 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 
 ## Ordem sugerida
 
-Modelo e rig (1 a 4), animação (5 a 10 e 31), render (15 a 19), VFX e game feel (11 a 14), e o restante conforme o jogo pedir.
+Modelo e rig (1 a 4), animação (5 a 10 e 31 a 33), render (15 a 19), VFX e game feel (11 a 14), e o restante conforme o jogo pedir.
