@@ -23,6 +23,7 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 8 | Mesmo movimento em vários modelos de vídeo | Melhor resultado no teste 5 pelo menor custo | A testar |
 | 9 | Clipes por código com limites de junta e IK nos pés | Números da verificação dentro do limite definido | A testar |
 | 10 | Prompt de vídeo com câmera e posição travadas | Personagem não anda nem gira no quadro | A testar |
+| 31 | Camada de dedos do Handcraft num personagem com arma ou ferramenta na mão | Nenhum dedo atravessa o cabo nos quadros amostrados e a animação do braço não muda | A testar |
 
 ## VFX e game feel
 
@@ -66,4 +67,4 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 
 ## Ordem sugerida
 
-Modelo e rig (1 a 4), animação (5 a 10), render (15 a 19), VFX e game feel (11 a 14), e o restante conforme o jogo pedir.
+Modelo e rig (1 a 4), animação (5 a 10 e 31), render (15 a 19), VFX e game feel (11 a 14), e o restante conforme o jogo pedir.
