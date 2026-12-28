@@ -38,11 +38,13 @@ Estudo feito em 27 e 28 de dezembro de 2026. Para cada fonte, a forma de leitura
 | Rikard Lindström | 3D a partir de mapas de profundidade e normais | https://x.com/rikard_io/status/2131031291801764072 |
 | Hakimi Eiqbal | Sprites pelo agente; HD-2D em código (posts promocionais) | https://x.com/hakimieiqbal/status/2135708835759210558 |
 | Yolwoocle | Shader de água 2D no Godot | https://x.com/yolwoocle_/status/2115452024263262238 |
+| Fumi Shingai | Mãos em 3D: biblioteca Handcraft, do Kevin Ngo | https://x.com/FumiShingai/status/2137335021874937997 |
 
 ## Páginas da web lidas por inteiro
 
 - VFX Apprentice, dez dicas do guia de VFX de League of Legends: https://www.vfxapprentice.com/blog/10-league-of-legends-vfx-design-tips
 - Resumo da palestra "50 Camera Mistakes" de John Nesky (16 dos 50): https://matellion.blogspot.com/2016/08/50-common-game-camera-mistakes-and-how.html
+- Handcraft, README do repositório (Kevin Ngo): https://github.com/kevintngo/handcraft
 
 ## Páginas lidas só por trecho da busca
 

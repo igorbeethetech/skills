@@ -44,6 +44,18 @@ Também dá para filmar você mesmo fazendo o movimento e usar como referência.
 
 Uma palestra clássica mostra um personagem responsivo com 13 keyframes no total e interpolação por código. Combina com as duas rotas: o vídeo ou o script dá as poses-chave, molas e IK dão o resto.
 
+## Mãos e dedos: biblioteca pronta
+
+Mão é onde a animação feita do zero mais denuncia. Ao pegar uma corda, o mínimo e o anelar chegam primeiro, os outros dedos fecham em sequência, o pulso cede quando vem o peso e a ordem de soltar também varia. Em vez de pedir isso ao agente, parta do Handcraft, do Kevin Ngo: 64 movimentos de mão a 60 fps, para a esquerda e a direita, licença MIT. Segundo o autor, a biblioteca foi feita por uma IA (Astra 6.3).
+
+- **Camada de dedos.** Mantém o braço e o alcance do seu personagem e aplica só as faixas dos dedos, com camada opcional de pulso. Entradas: `library/hands.glb`, `blender/Handcraft.blend` e as máscaras de junta em `library/bindings.json`.
+- **Interação completa.** Exporta um GLB das mãos de referência com o objeto. Peso e contato vêm gravados em faixas editáveis: os dedos apertam antes de levantar, o pulso cede e as pontas achatam no objeto. Clipes de duas mãos trazem as duas.
+- **Como adaptar.** Aponte o agente para o repositório e peça que ajuste as animações ao esqueleto do seu personagem. Ajuste às medidas do personagem e do objeto antes de ligar física ao vivo.
+- **Formatos.** glTF, Blender 5.2 e plugin para Unreal 5.9. A demonstração no navegador toca e exporta os clipes: https://kevintngo.github.io/handcraft/
+- **Condição.** O esqueleto precisa ter ossos de dedo. Confira isso antes de qualquer outra coisa; sem eles, o caminho é a arma presa ao punho do guia de rig.
+
+Repositório: https://github.com/kevintngo/handcraft
+
 ## Verificação por números
 
 Para cada clipe, imprima:
@@ -67,6 +79,7 @@ Marque toda falha. Se a `game-dev-studio` estiver disponível, o `motion_metrics
 
 | Sintoma | Causa provável | Correção |
 |---|---|---|
+| Dedos duros, ou mão que não reage ao peso do objeto | Mão animada do zero, sem ordem de fechamento nem pulso cedendo | Camada de dedos do Handcraft sobre a animação do braço |
 | Joelhos torcidos num clipe | Clipe veio de outra pose de repouso | Escrever o clipe no próprio esqueleto |
 | Pé desliza | Pé sem IK ou velocidade do clipe diferente da do jogo | IK nos pés; medir deslize em cm |
 | Loop dá tranco | Último quadro diferente do primeiro | Igualar quadros; medir a diferença |
