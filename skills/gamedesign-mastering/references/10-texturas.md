@@ -27,6 +27,19 @@ Uma textura com vários elementos (faixas de madeira, metal, molduras) reaprovei
 - **Props pequenos:** modelar no Blender e texturizar no gerador com referências do mesmo estilo sai mais barato que gerar o modelo inteiro.
 - **Personagens de fundo:** pular a textura e pintar chapado na engine.
 
+## Compressão para navegador e celular (relato, não testado)
+
+O Whatever Fruit Studios relata um corte de 83% na memória de textura da GPU ao empacotar os GLB de um jogo 3D de navegador para celular com texturas KTX2. O ganho vem do formato, que continua comprimido dentro da GPU; PNG e WebP são descomprimidos ao carregar. A ordem que eles seguem, com a ferramenta glTF Transform:
+
+1. **Converter texturas WebP para PNG antes.** Segundo o relato, a ferramenta pula WebP sem avisar, e a textura segue sem compressão.
+2. **Comprimir as texturas:** ETC1S para cor e mapas de dados comuns, UASTC para normal maps, que mostram blocos com ETC1S.
+3. **Comprimir a geometria por último** (meshopt).
+4. **Validar o arquivo** e guardar o GLB bruto ao lado do comprimido, para poder refazer.
+
+No mesmo relato: um atlas só por objeto (cor, um mapa com oclusão, roughness e metalness, e normal), em 2048 px para a tela de vitrine e 1024 px para o jogo.
+
+O artigo traz os comandos. Não foram copiados aqui: veja a fonte e confira na documentação do glTF Transform e da sua engine, que precisa do decodificador de KTX2 e de meshopt carregado. Fonte: https://x.com/WhateverFruitSt/status/2137543754718331391
+
 ## Ferramentas citadas (Blender, não testadas aqui)
 
 Ucupaint para camadas de pintura, Material Combiner para atlas, UVgami para UV automático.
@@ -40,3 +53,4 @@ No Roblox, texturas de 1024 px são o tamanho seguro e os normal maps seguem o p
 - Lado a lado, na câmera do jogo, algum objeto está visivelmente mais nítido ou mais borrado que os vizinhos?
 - Um asset novo destoa dos antigos?
 - O material reage à luz quando ela se move?
+- Depois de comprimir, o normal map mostra blocos de perto? A memória de textura caiu de fato, medida na engine?

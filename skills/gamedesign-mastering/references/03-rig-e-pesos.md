@@ -36,6 +36,10 @@ Não há biblioteca gratuita de clipes para gatos, então esqueleto e clipes sae
 
 Um exemplo publicado: personagem cortado em 20 partes, com rig, e uma lança de 2,1 m atravessando o punho fechado sem quebrar dedos. A ponta veio do gerador; a haste e as tiras foram feitas em código. Arma e escudo ficam como filhos do osso da mão e do antebraço.
 
+### Mãos e pés presos a um veículo ou aparelho
+
+Relato do Whatever Fruit Studios (ciclista numa bicicleta, não testado aqui): prenda as mãos aos pontos de encaixe dos punhos e as solas aos pedais usando a orientação completa, isto é, a direção e também o eixo da dobradiça. A rotação pelo arco mais curto resolve só a direção e deixa o cotovelo e o punho torcidos. Ajuste a escala do veículo à altura do personagem antes de prender (o relato usou 0,92) e confira em renders de teste: mão fechada no punho e sola plana no pedal. Fonte: https://x.com/WhateverFruitSt/status/2137543754718331391
+
 Ferramentas abertas citadas para isso (nenhuma testada por quem montou esta skill):
 
 - Open3D e PyVista, para cortar, limpar e medir malha em Python;
@@ -57,4 +61,5 @@ Ferramentas abertas citadas para isso (nenhuma testada por quem montou esta skil
 | Cabeça ou quadril rasga ao virar | Parte rígida encontra peso de outro osso na costura | Teste de poses, correção por vértice |
 | Parte fica para trás ao andar | Vértices sem osso | Todo vértice recebe o osso mais próximo |
 | Dedos atravessam a arma | Arma posta depois, sem prender | Arma como filha do osso da mão, punho fechado em volta |
+| Cotovelo ou punho torcido ao segurar o guidão | Mão presa por rotação de arco mais curto | Prender com orientação completa: direção e eixo da dobradiça |
 | Capa ou cabelo duro | Sem ossos próprios de tecido | Cadeia de ossos com mola |
