@@ -16,6 +16,7 @@ Estudo feito em 27 e 28 de dezembro de 2026. Para cada fonte, a forma de leitura
 | Kevin Ngo | Demo cinematográfico em Unreal (legenda do vídeo) | https://x.com/kevin_t_ngo/status/2132492085748265166 |
 | Kevin Ngo | Termos técnicos de render (legenda do vídeo) | https://x.com/kevin_t_ngo/status/2136180513711026574 |
 | condz | Animação por vídeo com esqueleto pintado (vídeo sem fala) | https://x.com/condzxyz/status/2137010493361455427 |
+| condz | Animação por vídeo: etapas, o que pedir, conferência e custos (artigo completo) | https://x.com/condzxyz/status/2137568770239377803 |
 | RevStudio Games | Animação por vídeo de referência | https://x.com/RevStudioGames/status/2124469471876403278 |
 | LayrKits | Folha de sprites a partir de vídeo (artigo completo) | https://x.com/LayrKits/article/2050277473116619240 |
 | rewind | Cena por nota contra a referência | https://x.com/rewind02/status/2113573386794254715 |
