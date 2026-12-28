@@ -1,0 +1,69 @@
+# Experimentos
+
+Cada linha é uma técnica do estudo transformada em teste, com critério objetivo. Só entra em regra de projeto ou em material de ensino o que foi aprovado. Registre cada execução com `assets/modelos/EXPERIMENTO.md`, incluindo o custo real.
+
+Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A testar".
+
+## Modelo e rig
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 1 | Folha ortográfica, mãos vazias, vistas nos encaixes certos | Sem segundo rosto e sem adereço fundido | A testar |
+| 2 | Limpeza, decimação e bake de cor e normal | Orçamento de triângulos atingido sem perda visível lado a lado | A testar |
+| 3 | Pesos por regra e teste de poses | Aresta mais esticada cai e não há espinhos | A testar |
+| 4 | Prop por código com lista de números | Vão zero entre peças e medidas iguais à lista | A testar |
+
+## Animação
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 5 | Animação por vídeo de referência, corrigida lado a lado | Sem estalo, loop aberto ou pé deslizando nas métricas | A testar |
+| 6 | Primeiro quadro seguro | Nada sai do quadro em nenhum frame | A testar |
+| 7 | A/B com e sem esqueleto pintado | Menos rodadas de correção até passar no teste 5 | A testar |
+| 8 | Mesmo movimento em vários modelos de vídeo | Melhor resultado no teste 5 pelo menor custo | A testar |
+| 9 | Clipes por código com limites de junta e IK nos pés | Números da verificação dentro do limite definido | A testar |
+| 10 | Prompt de vídeo com câmera e posição travadas | Personagem não anda nem gira no quadro | A testar |
+
+## VFX e game feel
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 11 | VFX: keyframes, vídeo, shader em tempo real | Lado a lado aprovado e custo de quadro no orçamento | A testar |
+| 12 | Hierarquia de VFX | Em tons de cinza, o pico de brilho está no impacto | A testar |
+| 13 | Timing em três estágios, pico no primeiro quarto | Golpe lê melhor que com curva linear, em teste com jogador | A testar |
+| 14 | Camadas de game feel, uma por vez | Cada camada melhora a leitura do golpe | A testar |
+
+## Render e cena
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 15 | Cena por nota contra a referência, LUT no fim | Nota sobe e estabiliza | A testar |
+| 16 | Luz por termos técnicos, com antes e depois | Leitura do personagem melhora em tons de cinza | A testar |
+| 17 | Painel de controles ao vivo com presets | Ajuste sai sem novo pedido | A testar |
+| 18 | Passe de visual separado do gameplay | Aproxima da imagem de clima sem perder o orçamento de quadro | A testar |
+| 19 | Encaixe por raycast depois da decoração | Nenhum item fica acima da superfície | A testar |
+
+## 2D
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 20 | Sprites: grade, paleta única e normal map | Uma cor por célula e a luz da engine reage | A testar |
+| 21 | Seleção de quadros: primeiro, último, meio | O loop não parece preso | A testar |
+| 22 | Mapa pintado sobre planta chapada, com vizinhos colados | Emendas contínuas entre os pedaços | A testar |
+| 23 | Caixa cinza ortográfica como base de cena pintada | Paredes e escala não entortam | A testar |
+| 24 | Alfa combinado em sprite com efeitos | Sem halo nem grão sob luz dinâmica | A testar |
+
+## Processo, câmera, cutscene e áudio
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 25 | Brief por sistema com cabeçalho fixo e registro de progresso | Nenhuma sessão estoura o limite; o que funcionava continua | A testar |
+| 26 | JSON de prompts aprovados e log de shaders | Asset novo não destoa dos antigos | A testar |
+| 27 | UI: gerar a imagem da tela e mandar o agente igualar | Lado a lado aprovado | A testar |
+| 28 | Cutscene com camera blend e animação de skip | Entra e sai sem tranco; pular restaura o gameplay | A testar |
+| 29 | Câmera com distância e FOV derivados do pitch | Sem salto ao olhar para cima ou para baixo | A testar |
+| 30 | Som a partir de espectrograma pintado | Som reconhecível depois da conversão | A testar |
+
+## Ordem sugerida
+
+Modelo e rig (1 a 4), animação (5 a 10), render (15 a 19), VFX e game feel (11 a 14), e o restante conforme o jogo pedir.

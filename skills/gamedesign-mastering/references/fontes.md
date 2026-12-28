@@ -1,0 +1,71 @@
+# Fontes
+
+Estudo feito em 27 e 28 de dezembro de 2026. Para cada fonte, a forma de leitura: texto completo, legenda automática do vídeo, quadros pausados, ou só o trecho devolvido pela busca. Vídeos sem legenda não foram assistidos como vídeo.
+
+## Posts e artigos do X lidos por inteiro
+
+| Autor | Assunto | Link |
+|---|---|---|
+| Kensei | Modelos 3D em 15 passos (rota, folha, limpeza, rig, clipes, exportação) | https://x.com/0xKense1/status/2118717647357395170 |
+| Kensei | Jogo 3D em Unity em 14 passos (plano, animação, mundo, briefs; partes) | https://x.com/0xKense1/status/2112557260375298530 |
+| Kensei | 13 ferramentas de rig, textura e exportação | https://x.com/0xKense1/status/2126061549563326606 |
+| Kensei | Armadura em partes e arma na mão | https://x.com/0xKense1/status/2129585502839812117 |
+| Kevin Ngo | VFX por keyframes, vídeo e shader | https://x.com/kevin_t_ngo/status/2133664950212342063 |
+| Kevin Ngo | Cinco ataques recriados em 3D | https://x.com/kevin_t_ngo/status/2134202103484874927 |
+| Kevin Ngo | Pipeline de pixel art (legenda do vídeo) | https://x.com/kevin_t_ngo/status/2131041299927339474 |
+| Kevin Ngo | Demo cinematográfico em Unreal (legenda do vídeo) | https://x.com/kevin_t_ngo/status/2132492085748265166 |
+| Kevin Ngo | Termos técnicos de render (legenda do vídeo) | https://x.com/kevin_t_ngo/status/2136180513711026574 |
+| condz | Animação por vídeo com esqueleto pintado (vídeo sem fala) | https://x.com/condzxyz/status/2137010493361455427 |
+| RevStudio Games | Animação por vídeo de referência | https://x.com/RevStudioGames/status/2124469471876403278 |
+| LayrKits | Folha de sprites a partir de vídeo (artigo completo) | https://x.com/LayrKits/article/2050277473116619240 |
+| rewind | Cena por nota contra a referência | https://x.com/rewind02/status/2113573386794254715 |
+| rewind | Fluxo de seis semanas com prompts em JSON | https://x.com/rewind02/status/2113934403478999211 |
+| rewind | Jogo no navegador e trailer no Blender | https://x.com/rewind02/status/2112125144508277165 |
+| rewind | Existir primeiro, polir depois | https://x.com/rewind02/status/2111466550045622537 |
+| rewind | Gastar tokens só onde o jogador olha | https://x.com/rewind02/status/2123023253182586966 |
+| rewind | City builder todo em código, livro de regras de estilo | https://x.com/rewind02/status/2126660672012394782 |
+| Mike Yan | Cinco termos de render | https://x.com/mikewty/status/2137124212347212060 |
+| Mike Yan | Conversa de vocabulário | https://x.com/mikewty/status/2135057858853314588 |
+| Chetan Ankola | Controles ao vivo | https://x.com/chetanankola/status/2133864895154393451 |
+| Gogna | Prompt de render "AAA" | https://x.com/gognaa/status/2135435633418256684 |
+| After The Wind | Cutscene com splats | https://x.com/afterthewinddev/status/2135769355174519130 |
+| geodraws | Processo de VFX em dez passos | https://x.com/geodraws_art/status/2111106847302455602 |
+| André Cardoso | Camadas de game feel (vídeo em nove quadros) | https://x.com/andre_mc/status/2064038529949180259 |
+| Kimo | Limpeza de pixel art | https://x.com/asynkimo/status/2114796665307578732 |
+| Chong-U | Sprites prontos para jogo (capítulos e respostas) | https://x.com/chongdashu/status/2052743876943720862 |
+| Cayden | Skill de cena isométrica em pixel art | https://x.com/Cayden970207/status/2134287726900072742 |
+| Startracker | Alfa combinado para sprites | https://x.com/startracker/status/2024167501928812844 |
+| Rikard Lindström | 3D a partir de mapas de profundidade e normais | https://x.com/rikard_io/status/2131031291801764072 |
+| Hakimi Eiqbal | Sprites pelo agente; HD-2D em código (posts promocionais) | https://x.com/hakimieiqbal/status/2135708835759210558 |
+| Yolwoocle | Shader de água 2D no Godot | https://x.com/yolwoocle_/status/2115452024263262238 |
+
+## Páginas da web lidas por inteiro
+
+- VFX Apprentice, dez dicas do guia de VFX de League of Legends: https://www.vfxapprentice.com/blog/10-league-of-legends-vfx-design-tips
+- Resumo da palestra "50 Camera Mistakes" de John Nesky (16 dos 50): https://matellion.blogspot.com/2016/08/50-common-game-camera-mistakes-and-how.html
+
+## Páginas lidas só por trecho da busca
+
+- GMTK, câmera 2D: https://gmtk.substack.com/p/how-to-make-a-good-2d-camera
+- Daniel Holden, molas: https://theorangeduck.com/page/spring-roll-call
+- David Rosen, animação procedural (GDC): https://gdcvault.com/play/1020049/Animation-Bootcamp-An-Indie-Approach
+- Phantom Camera (Godot): https://github.com/ramokz/phantom-camera
+- Godot 4.4, SpringBoneSimulator3D: https://gamefromscratch.com/godot-4-4-gets-jiggle-physics/
+- Riot, clareza em League: https://www.leagueoflegends.com/en-us/news/dev/clarity-in-league/
+- Scott Rogers, Level Up!, capítulo de cutscenes: https://www.oreilly.com/library/view/level-up-the/9781118877197/xhtml/20_9781118877166-ch17.xhtml
+- Epic, integração de cinemáticas: https://dev.epicgames.com/documentation/en-us/uefn/making-cinematics-4-integrating-cinematics-in-unreal-editor-for-fortnite
+- 80 Level, evolução das cinemáticas: https://80.lv/articles/from-pixel-scenes-to-one-shot-cameras-the-evolution-of-game-cinematics
+- Densidade de texel: https://rebusfarm.net/blog/texel-density-basics-every-artist-should-know
+- Trim sheets: https://devforum.roblox.com/t/3171223
+- Tunic, leitura isométrica: https://www.artstation.com/blogs/retrostyle-games1/rD22V/tunic-art-style-isometric-charm-and-readability
+- Diablo IV, assets e estilo: https://www.artstation.com/artwork/1NQRL2
+
+## Ainda na fila
+
+- Kensei: prompt completo da arma na mão, post "o agente joga o próprio jogo", efeitos no Roblox.
+- rewind: curso de Unreal (testes), jogo da ema mecânica.
+- m4lka: artigo com mais de 100 defeitos registrados em filmes 3D.
+- Chong-U: versão no YouTube e repositório de prompts.
+- Cayden: skills de personagem e de água em pixel art.
+- Nesky: os 34 erros que o resumo não cobre.
+- UI e HUD, mixagem de áudio, ferramentas de cutscene por engine.
