@@ -12,6 +12,8 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 2 | Limpeza, decimação e bake de cor e normal | Orçamento de triângulos atingido sem perda visível lado a lado | A testar |
 | 3 | Pesos por regra e teste de poses | Aresta mais esticada cai e não há espinhos | A testar |
 | 4 | Prop por código com lista de números | Vão zero entre peças e medidas iguais à lista | A testar |
+| 34 | Personagem gerado: remalha e bake do gerador contra decimação e bake no Blender, com o equipamento já nas referências | No orçamento de triângulos, o rosto e o detalhe de superfície ficam iguais ou melhores lado a lado na câmera do jogo, sem editar a malha | A testar |
+| 35 | Prop por código com peças que giram: origem no eixo e varredura de folga em passos de 5 graus | Zero sobreposições fora da zona do eixo numa volta inteira de cada peça móvel | A testar |
 
 ## Animação
 
@@ -45,6 +47,7 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 17 | Painel de controles ao vivo com presets | Ajuste sai sem novo pedido | A testar |
 | 18 | Passe de visual separado do gameplay | Aproxima da imagem de clima sem perder o orçamento de quadro | A testar |
 | 19 | Encaixe por raycast depois da decoração | Nenhum item fica acima da superfície | A testar |
+| 36 | GLB de navegador com texturas KTX2 (ETC1S na cor, UASTC no normal map) e geometria comprimida por último | Memória de textura na GPU cai pelo menos pela metade, medida na engine, sem diferença visível lado a lado nem blocos no normal map | A testar |
 
 ## 2D
 
@@ -55,6 +58,7 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 22 | Mapa pintado sobre planta chapada, com vizinhos colados | Emendas contínuas entre os pedaços | A testar |
 | 23 | Caixa cinza ortográfica como base de cena pintada | Paredes e escala não entortam | A testar |
 | 24 | Alfa combinado em sprite com efeitos | Sem halo nem grão sob luz dinâmica | A testar |
+| 37 | Pivô na linha das solas em poses de alturas diferentes (em pé e agachado) | A linha mais baixa de pixels opacos fica na mesma altura da tela nas duas poses | A testar |
 
 ## Processo, câmera, cutscene e áudio
 
@@ -66,7 +70,8 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 28 | Cutscene com camera blend e animação de skip | Entra e sai sem tranco; pular restaura o gameplay | A testar |
 | 29 | Câmera com distância e FOV derivados do pitch | Sem salto ao olhar para cima ou para baixo | A testar |
 | 30 | Som a partir de espectrograma pintado | Som reconhecível depois da conversão | A testar |
+| 38 | Mesma tarefa em dois modelos, por tipo de tarefa (código, UI, efeito, animação) | Um deles passa no critério da tarefa em menos tempo ou custo, sem mais rodadas de correção; a divisão fica escrita no projeto | A testar |
 
 ## Ordem sugerida
 
-Modelo e rig (1 a 4), animação (5 a 10 e 31 a 33), render (15 a 19), VFX e game feel (11 a 14), e o restante conforme o jogo pedir.
+Modelo e rig (1 a 4, 34 e 35), animação (5 a 10 e 31 a 33), render (15 a 19 e 36), VFX e game feel (11 a 14), e o restante conforme o jogo pedir.

@@ -22,6 +22,12 @@ Os três se resolvem por script, não por prompt.
 
 Se a animação parecer presa no loop, os últimos quadros estão parecidos demais com os primeiros: mantenha só o que melhor emenda. Chroma key sai de graça; remoção de fundo por IA custa.
 
+## Pivô nas solas, não no centro
+
+Relato de Silen, com um teste desenhado para isso (não testado aqui): duas poses do mesmo personagem, em pé e agachado, com os mesmos desenhos. O quadro agachado é 16 pixels mais baixo. Com o pivô no centro de cada quadro, a engine alinha os centros, e as botas do agachado sobem 8 pixels: o personagem flutua ao agachar. Com o pivô na linha das solas, os pés ficam no chão nas duas poses.
+
+Regra: em personagem que pisa no chão, o pivô de todo quadro fica na linha das solas, no meio dos pés, e o script que monta a folha grava esse ponto por quadro. Vale para qualquer troca entre poses de alturas diferentes (agachar, pular, cair, atacar com a arma erguida). Para conferir, meça a linha mais baixa de pixels opacos de cada quadro já posicionado pelo pivô: ela deve ser a mesma em todas as poses apoiadas no chão. Fonte: https://x.com/silenbuilds/status/2137561787490857348
+
 ## Limpeza de pixel art
 
 1. Achar a grade pretendida.
@@ -69,6 +75,7 @@ A ideia serve também ao 3D: geometria e escala vêm de código, e o modelo de i
 | Sintoma | Causa provável | Correção |
 |---|---|---|
 | Personagem treme no lugar | Quadros derivam ou foram recortados | Não recortar; ancorar e normalizar por script |
+| Personagem sobe ou afunda ao agachar ou trocar de pose | Pivô no centro do quadro, e os quadros têm alturas diferentes | Pivô na linha das solas, gravado por quadro |
 | Pixels de tamanhos diferentes | Imagem gerada fora de grade | Achar a grade e reconstruir |
 | Cores piscam entre quadros | Paleta por quadro | Paleta compartilhada entre quadros |
 | Loop parece preso | Fim parecido demais com o começo | Cortar os últimos quadros |

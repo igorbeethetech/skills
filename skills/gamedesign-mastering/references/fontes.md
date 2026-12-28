@@ -40,6 +40,10 @@ Estudo feito em 27 e 28 de dezembro de 2026. Para cada fonte, a forma de leitura
 | Hakimi Eiqbal | Sprites pelo agente; HD-2D em código (posts promocionais) | https://x.com/hakimieiqbal/status/2135708835759210558 |
 | Yolwoocle | Shader de água 2D no Godot | https://x.com/yolwoocle_/status/2115452024263262238 |
 | Fumi Shingai | Mãos em 3D: biblioteca Handcraft, do Kevin Ngo | https://x.com/FumiShingai/status/2137335021874937997 |
+| Whatever Fruit Studios | Personagem sem tocar na malha, bicicleta por script com varredura de folga, compressão KTX2 (artigo completo; radar de 28/12/2026) | https://x.com/WhateverFruitSt/status/2137543754718331391 |
+| Silen | Pivô do sprite nas solas (texto e três quadros do vídeo, que tem legenda embutida na imagem) | https://x.com/silenbuilds/status/2137561787490857348 |
+| condz | Dividir o trabalho entre Opus 5.5 e 5.6 (texto e respostas) | https://x.com/condzxyz/status/2137583906949919049 |
+| Danny Limanseta | Um modelo para cada tarefa de jogo (texto e respostas) | https://x.com/DannyLimanseta/status/2137599143615041855 |
 
 ## Páginas da web lidas por inteiro
 
@@ -72,3 +76,5 @@ Estudo feito em 27 e 28 de dezembro de 2026. Para cada fonte, a forma de leitura
 - Cayden: skills de personagem e de água em pixel art.
 - Nesky: os 34 erros que o resumo não cobre.
 - UI e HUD, mixagem de áudio, ferramentas de cutscene por engine.
+- barney (@Southclaws): esculpir em alta, retopologia com laços de aresta pensando no rig, e só então pesos. Lido em 28/12/2026 e deixado de fora pelo limite de cinco técnicas por execução: https://x.com/Southclaws/status/2137628757951209720
+- Cayden: artigo em inglês "How I Built a Pixel Game in 10 Days", com o repositório nb3-pixel-craft. Só o começo foi lido: https://x.com/Cayden970207/status/2137563798101970977
