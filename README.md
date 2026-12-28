@@ -20,6 +20,7 @@ Each skill is a self-contained package that teaches Claude how to build specific
 | [**motion-promo-video**](skills/motion-promo-video/) | Create motion-design promo videos (Reels/TikTok/Shorts/16:9) of any software product from its repo, a description or just screenshots — kinetic type, floating UI objects, cursor interactions and a synced synthesized soundtrack, rendered deterministically at 60 fps. | Stable |
 | [**real-designer**](skills/real-designer/) | Four-phase frontend workflow for interfaces that do not look AI-generated: visual DNA from a real reference, real components first, an explicit ban list and checklist, and a browser stress test (worst-case data, 1440 to 320 px, light and dark) as the definition of done. | Stable |
 | [**game-dev-studio**](skills/game-dev-studio/) | Run game production like a small studio, from idea to store page, in Godot, Unity, Unreal, browser or Roblox: engine and style choice, 2D/3D art and prompts, rigging and animation, combat, HUD, audio, tests and performance. Guides in Portuguese; scripts for Blender, animation metrics and textures. | Beta |
+| [**gamedesign-mastering**](skills/gamedesign-mastering/) | Craft and polish for 2D and 3D games made with AI: avoid gross failures in models, rigs, animation, rendering and sprites, and decide where, when and how to use VFX, game feel, camera, cutscenes, lighting, textures and audio. Symptom-to-fix guides in Portuguese, 30 experiments with pass criteria, and a render-vs-reference scoring script. | Beta |
 
 > More skills coming soon. See the [Roadmap](#roadmap) below.
 
@@ -160,12 +161,19 @@ skills/
     │       ├── browser-stress-test.md   Worst-case data, widths, CSS patterns, report template
     │       └── sources.md               Reference sites, registries, companion skills
     │
-    └── game-dev-studio/             <- Game production guide, five engines
+    ├── game-dev-studio/             <- Game production guide, five engines
+    │   ├── SKILL.md                     Entry point (Claude reads this)
+    │   ├── README.md                    Skill documentation
+    │   ├── references/                  13 production guides + 5 engine guides
+    │   ├── scripts/                     Rig, pose extraction, motion metrics, assets, textures, audio
+    │   └── assets/modelos/              Plan, design, result and decision templates
+    │
+    └── gamedesign-mastering/        <- Craft and polish for AI-made games
         ├── SKILL.md                     Entry point (Claude reads this)
         ├── README.md                    Skill documentation
-        ├── references/                  13 production guides + 5 engine guides
-        ├── scripts/                     Rig, pose extraction, motion metrics, assets, textures, audio
-        └── assets/modelos/              Plan, design, result and decision templates
+        ├── references/                  13 craft guides + sources
+        ├── scripts/                     Render-vs-reference score
+        └── assets/modelos/              Brief and experiment templates
 ```
 
 Each skill is **fully self-contained** in its own folder. No shared dependencies between skills. Skills with scripts (like `motion-promo-video`) declare their dependencies in their own `package.json` — run `npm install` inside the skill folder after copying it.
