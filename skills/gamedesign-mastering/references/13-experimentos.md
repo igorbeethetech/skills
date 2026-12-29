@@ -71,6 +71,11 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 29 | Câmera com distância e FOV derivados do pitch | Sem salto ao olhar para cima ou para baixo | A testar |
 | 30 | Som a partir de espectrograma pintado | Som reconhecível depois da conversão | A testar |
 | 38 | Mesma tarefa em dois modelos, por tipo de tarefa (código, UI, efeito, animação) | Um deles passa no critério da tarefa em menos tempo ou custo, sem mais rodadas de correção; a divisão fica escrita no projeto | A testar |
+| 39 | Retopologia automática no Blender (CurioMesh) num asset orgânico pesado | Contagem de faces cai pelo menos 90%, sem diferença visível lado a lado e sem face quebrada | A testar |
+| 40 | Agente ligado ao editor por MCP (Godot MCP) num erro de execução real | O agente lê o erro e corrige sem ninguém copiar log nem captura | A testar |
+| 41 | Playwright dirigindo a versão de navegador do jogo | Um roteiro de dois minutos roda sozinho, com capturas e sem erro no console | A testar |
+| 42 | Rig por IA aberto (UniRig) contra o rig automático pago, no mesmo personagem | Aresta mais esticada no teste de poses igual ou menor, com custo menor | A testar |
+| 43 | Ossos e clipes prontos pelo navegador (Mesh2Motion) como primeira animação de um personagem novo | Passa nas métricas de animação (pé, loop, salto de osso) sem edição manual | A testar |
 
 ## Ordem sugerida
 

@@ -20,6 +20,8 @@ Roupa que estica com o braço tem uma causa: o gerador entrega uma casca fundida
 
 Num exemplo publicado, com braços a 90 graus, a aresta mais esticada caiu de 40 para 16 vezes o tamanho de repouso com as regras.
 
+Alternativas abertas ao rig automático pago (previsão de ossos e pesos por IA, e ossos com clipes prontos pelo navegador) estão em `14-modelos-e-ferramentas.md`. Entram como hipótese: compare com o teste de poses acima.
+
 ## Cuidados
 
 - Nunca suavize pesos entre duas partes marcadas: o osso da mão vaza para o casaco e puxa um espinho. Suavize só em ombro, cotovelo e joelho, dentro de uma parte.

@@ -71,6 +71,8 @@ Isso contradiz, para personagem gerado, o passo 4 da limpeza abaixo. Trate como 
 
 Orçamentos relatados: até 20 mil triângulos por malha no Roblox, 40 a 70 mil para herói no Unity, 3 mil para multidão. Faça a cópia de multidão: num teste, 238 modelos completos na tela rodaram a 9 fps.
 
+Para rocha, tronco e outras formas orgânicas escaneadas ou geradas, há um relato de retopologia automática no Blender com bom resultado, e mau resultado em peças mecânicas: veja "Ferramentas abertas por tarefa travada" em `14-modelos-e-ferramentas.md`.
+
 ## Custos relatados (confira antes de prometer)
 
 No Tripo, em novembro de 2026: geometria multivista de 20 a 30 créditos, textura de 10 a 30, cerca de 60 créditos (US$ 0,60) com textura detalhada. Retopologia e auto-rig são cobrados à parte e podem ser feitos no Blender. Alternativa local: Hunyuan3D numa placa de vídeo, com rostos mais moles e mãos fundidas ao que seguram; a licença dele exclui algumas regiões.

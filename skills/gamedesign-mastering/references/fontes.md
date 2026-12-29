@@ -44,6 +44,8 @@ Estudo feito em 27 e 28 de dezembro de 2026. Para cada fonte, a forma de leitura
 | Silen | Pivô do sprite nas solas (texto e três quadros do vídeo, que tem legenda embutida na imagem) | https://x.com/silenbuilds/status/2137561787490857348 |
 | condz | Dividir o trabalho entre Opus 5.5 e 5.6 (texto e respostas) | https://x.com/condzxyz/status/2137583906949919049 |
 | Danny Limanseta | Um modelo para cada tarefa de jogo (texto e respostas) | https://x.com/DannyLimanseta/status/2137599143615041855 |
+| Nagi | 20 repositórios para a base de um jogo 3D com agente (texto completo; vídeo sem fala, não visto) | https://x.com/nagi_aiwatch/status/2137404009921319067 |
+| Nagi | Mapa de 32 projetos abertos por tarefa travada, com licenças e um teste de retopologia (artigo completo, lido em japonês) | https://x.com/nagi_aiwatch/status/2134587321706274983 |
 
 ## Páginas da web lidas por inteiro
 
