@@ -51,7 +51,7 @@ Abra só o guia que a tarefa pede.
 | Textura borrada ao lado de outra nítida, estilo que não combina | `references/10-texturas.md` |
 | Sprite pisca, vaza, deriva; pixel art "sujo"; cena isométrica torta | `references/11-sprites-2d.md` |
 | Música, efeitos sonoros, voz | `references/12-audio.md` |
-| Qual modelo de IA usar em cada tarefa, ferramentas novas, custos relatados | `references/14-modelos-e-ferramentas.md` |
+| Qual modelo de IA usar em cada tarefa, ferramenta aberta para a tarefa que travou, custos relatados | `references/14-modelos-e-ferramentas.md` |
 | Lista de testes com critério de aprovação | `references/13-experimentos.md` |
 | De onde veio cada técnica | `references/fontes.md` |
 

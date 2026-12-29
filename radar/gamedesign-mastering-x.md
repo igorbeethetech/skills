@@ -10,7 +10,7 @@ Animação de personagem, modelagem 3D, rig, VFX, câmera, cutscenes, luz e rend
 
 1. Itens salvos do Igor no X (https://x.com/i/bookmarks).
 2. Linha do tempo "Seguindo".
-3. Contas: @condzxyz, @0xKense1, @kevin_t_ngo, @rewind02, @LayrKits, @RevStudioGames, @FumiShingai, @Cayden970207, @chongdashu, @mikewty, @hakimieiqbal, @startracker, @rikard_io, @geodraws_art, @afterthewinddev, @andre_mc, @asynkimo, @yolwoocle_.
+3. Contas: @condzxyz, @0xKense1, @kevin_t_ngo, @rewind02, @LayrKits, @RevStudioGames, @FumiShingai, @Cayden970207, @chongdashu, @mikewty, @hakimieiqbal, @startracker, @rikard_io, @geodraws_art, @afterthewinddev, @andre_mc, @asynkimo, @yolwoocle_, @nagi_aiwatch, @WhateverFruitSt, @DannyLimanseta.
 4. Buscas, na aba "Mais recentes": `claude code game animation`, `AI 3D rigging game`, `AI game dev workflow`, `godot webgpu`, `gamedev VFX breakdown`, `AI sprite sheet`, `tripo OR meshy OR hunyuan3d game`, `jogo com IA animação`.
 
 ## O que entra na skill
@@ -19,6 +19,7 @@ Só técnica concreta, com passo que dá para repetir e critério para saber se 
 
 ## Última execução
 
+- 2026-12-28 (à mão, a pedido do Igor): duas listas do Nagi viraram a seção de ferramentas abertas do guia 14 e os experimentos 39 a 43.
 - 2026-12-28 (primeira execução agendada, 22:44 UTC): 13 posts lidos, 5 técnicas, experimentos 34 a 38. Entraram: personagem sem tocar na malha e prop com varredura de folga (guia 02, com uma nota no 03), compressão KTX2 (guia 10), pivô do sprite nas solas (guia 11) e divisão do trabalho entre modelos (guia 14, novo). Itens salvos sem post novo; linha do tempo "Seguindo" sem técnica.
 - 2026-12-28: arquivo criado à mão, junto com o artigo do condz e a dica do Handcraft.
 

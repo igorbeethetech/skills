@@ -20,6 +20,38 @@ Como usar sem acreditar de graça:
 
 Uma sugestão que apareceu nas respostas ao segundo relato, ainda sem resultado mostrado: usar um modelo com visão para assistir a vídeos do gameplay e apontar o que melhorar.
 
+## Ferramentas abertas por tarefa travada
+
+Duas listas do mesmo autor (Nagi, ex-engenheiro de Unity), de dezembro de 2026: 20 repositórios para dar a um agente a base de um jogo 3D, e um mapa de 32 projetos abertos organizado pela tarefa em que o trabalho trava. Ele avisa que só rodou uma das ferramentas (o CurioMesh) e que escolheu as outras pela descrição oficial e pela licença. As licenças abaixo são as que ele relata; confira no repositório antes de usar. As listas completas, com os endereços, estão nas fontes.
+
+A regra dele vale mais que a lista: não instale tudo. Troque só a peça que está travando e leve o jogo até o fim. O segundo post sugere colar a lista inteira no agente e deixar que ele instale; prefira escolher item por item e ler cada repositório antes.
+
+| Onde trava | Ferramenta | Licença relatada | Serve quando | Não serve quando |
+|---|---|---|---|---|
+| O agente não enxerga o editor | Godot MCP, Unity MCP, MCP for Blender | Não informada | O agente precisa abrir o projeto, ler erros, criar cenas ou modelar de dentro do editor | Você ainda não leu o que cada servidor pode fazer na sua máquina |
+| Ninguém joga a versão de navegador entre uma mudança e outra | Playwright | Não informada | O agente dirige o jogo no navegador, captura a tela e lê erros do console | O jogo não roda em navegador |
+| Personagem novo sem esqueleto | UniRig | MIT | Prever ossos e pesos por IA, inclusive em animais | Sem placa CUDA de 8 GB ou mais; é código de pesquisa |
+| Personagem parado como um poste | Mesh2Motion | Código MIT, movimentos CC0 | Pôr ossos e clipes prontos pelo navegador, com GLB na entrada e na saída | O jogo pede movimento próprio; aí vale a rota por vídeo do guia de animação |
+| Dedos duros | Handcraft | MIT | Camada de dedos sobre a animação do braço | O esqueleto não tem ossos de dedo |
+| Cabelo e saia rígidos | KawaiiPhysics | MIT | Projeto em Unreal | Outra engine; no Godot, veja o movimento secundário do guia de rig |
+| Rocha ou tronco escaneado pesado demais | CurioMesh, no Blender | GPL-3.0 | Formas orgânicas: no teste do autor, uma rocha de 109 mil faces caiu para 4 mil quadriláteros quase sem diferença | Peças mecânicas: num guindaste de 609 partes sobraram 154 faces quebradas depois de 8 minutos de correção automática |
+| GLB pesado para navegador | glTF Transform | MIT | Comprimir por linha de comando | Erro de forma; isso se corrige no Blender |
+| Fase 3D sem bloqueio jogável | TrenchBroom com func_godot | GPL-3.0 e MIT | Montar a fase com caixas e levar ao Godot 4 para testar o jogo, não o visual | A fase já está modelada |
+| Terreno aberto grande no Godot | Terrain3D | MIT | Terreno amplo com vegetação | O jogo é só de interiores |
+| Inimigos com comportamento crescendo | LimboAI | MIT | Árvores de comportamento no Godot 4, quando os inimigos se multiplicam | Há poucos inimigos e um script simples resolve |
+| Diálogo no meio da ação | Dialogic | MIT | Godot 4.5 ou mais novo | Jogo que é só novela visual; para isso ele indica o Ren'Py |
+| Efeitos de partícula | Effekseer; TsubuNova | MIT | O primeiro tem plugins oficiais para Unity, Unreal e Godot; o segundo é um editor no navegador que o agente opera por MCP | No TsubuNova, projeto Godot sem .NET |
+| Textura de material | Material Maker; ArmorPaint | MIT; zlib | Texturas por nós; pintura direta no modelo | No ArmorPaint, quem não compila o código paga pelo programa pronto |
+| Pixel art, mapa 2D e som provisório | Pixelorama, LDtk e jsfxr | MIT, MIT e Unlicense | Desenho e animação com folha de sprites; mapa com regras de ladrilho; efeito sonoro retrô em um clique | Luz que se move sobre o sprite: aí ele acrescenta o Laigter para gerar normal map |
+| Jogo 3D em navegador sem motor | three.js com Rapier; Postprocessing, three.quarks e Tone.js | Não informada | Renderização e física separadas, com efeitos de tela, partículas e som por cima | O projeto já está num motor com exportação para web |
+
+Duas armadilhas de licença que o autor destaca:
+
+- Código e arte podem ter licenças diferentes no mesmo projeto. Um dos repositórios de exemplo que ele lista tem código livre e arte que não pode ser usada comercialmente.
+- O que você cria com uma ferramenta GPL costuma ser seu. Embutir no jogo o código GPL ou os assets que vêm com ela é outra história.
+
+Para aprender desmontando, ele indica os projetos de demonstração oficiais do Godot e um esqueleto aberto de RPG por turnos.
+
 ## Ferramentas e custos relatados
 
 | Ferramenta | Para que serve em jogo | Custo relatado | Data | Fonte |
@@ -35,4 +67,6 @@ O uso de cada uma está nos guias `02-modelos-3d.md` e `10-texturas.md`.
 | Sintoma | Causa provável | Correção |
 |---|---|---|
 | Sessões lentas ou caras em tarefa simples | Modelo mais forte e esforço máximo usados para tudo | Medir a mesma tarefa em dois modelos e fixar a divisão por tipo de tarefa |
+| Ferramenta aberta impede vender o jogo | Arte com licença não comercial, ou código GPL embutido no jogo | Conferir a licença do código e a dos assets em separado, antes de usar |
+| Dez ferramentas instaladas e nenhuma dominada | Lista inteira instalada de uma vez | Trocar só a peça que trava, uma por vez, com experimento |
 | Custo real muito diferente do relatado | Preço ou limite mudou desde a data do relato | Conferir a página de preços antes de prometer |
