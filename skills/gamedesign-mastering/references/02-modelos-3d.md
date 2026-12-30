@@ -1,6 +1,6 @@
 # Modelos 3D e personagens
 
-A rota depende do objeto: código para o que se mede com régua, gerador para o que seria esculpido. Fonte principal: guia de 15 passos do Kensei; complementos de Rikard Lindström e rewind.
+A rota depende do objeto: código para o que se mede com régua, gerador para o que seria esculpido. Fonte principal: guia de 15 passos do Kensei; complementos de Rikard Lindström, rewind, Scott Foster e Captain Swish.
 
 ## Qual rota
 
@@ -61,6 +61,28 @@ A primeira tentativa do estúdio seguiu o caminho comum: gerar o personagem sem 
 
 Isso contradiz, para personagem gerado, o passo 4 da limpeza abaixo. Trate como um A/B: o mesmo personagem pelos dois caminhos, lado a lado, na câmera do jogo (experimento 34). Fonte: https://x.com/WhateverFruitSt/status/2137543754718331391
 
+### Cabeça gerada à parte (relato de Scott Foster, não testado)
+
+O autor media quanto a silhueta de frente do modelo batia com a da arte conceitual e relata ter saído de 71% para 92% no primeiro personagem dele. Ele não diz como mediu. Os passos do relato:
+
+1. Vistas de frente, lado e costas da arte conceitual.
+2. **Cabeça gerada sozinha, a partir de vistas em close; corpo gerado à parte.** Foi o passo que ele aponta como o de maior ganho: com o corpo inteiro numa geração só, o rosto saía realista demais para o estilo.
+3. As duas partes em dois geradores (Tripo e Meshy), em malha alta, para escolher.
+4. Retopologia e rig por um agente no Blender, via MCP.
+5. As duas versões na engine, lado a lado.
+
+O que isso acrescenta: o rosto ocupa poucos pixels numa folha de corpo inteiro, e o gerador preenche o que falta com o padrão dele. Um close dá ao gerador o rosto no estilo certo. O custo é uma emenda no pescoço, que o relato não comenta (uma resposta ao post aponta justamente o pescoço): planeje a emenda escondida por gola, lenço ou cabelo, e funda os vértices antes do rig. Para medir, renderize a vista de frente ortográfica na mesma escala da arte, tire a máscara das duas e compare as áreas (interseção sobre união). Experimento 53. Fonte: https://x.com/scottyfost/status/2138325515505197445
+
+### Refino com revisor separado (relato de Captain Swish, não testado)
+
+Para o modelo gerado que sai legível mas com cara de cera derretida, principalmente no rosto. O autor entregou ao agente as imagens de referência e o modelo e pediu refino em rodadas, com campos de distância (SDF), até bater com o desenho. As regras do pedido, com as palavras daqui:
+
+- **Quem modela não se avalia.** Até quatro subagentes modelam; um revisor independente dá uma nota de 1 a 100 para fidelidade às referências e para anatomia.
+- **Meta numérica:** as rodadas continuam até a nota chegar a 90.
+- **Teto com parada:** depois de 9 rodadas o agente para e espera a pessoa confirmar se continua.
+
+Ele relata cerca de 3 horas de refino sobre um modelo que o gerador fez em minutos, e achou que valeu. É uma imagem de antes e depois, de um autor só: a nota é dada por um modelo, então confirme com um lado a lado às cegas na câmera do jogo e anote tempo e custo (o guia `01-ciclo-e-briefs.md` trata de rodadas com teto). O texto do pedido está na fonte. Experimento 54. Fonte: https://x.com/_captainswish/status/2138328885414531140
+
 ## Limpeza antes de qualquer osso
 
 1. Virar para o eixo da engine, pés no zero, altura real, aplicar transformações.
@@ -101,4 +123,6 @@ Para armadura e arma, corte o modelo em partes (bibliotecas de malha em Python f
 | Roda ou pedal atravessa o quadro ao girar | Origem fora do eixo ou folga nunca testada | Origem no eixo e varredura de folga em passos de 5 graus |
 | Rosto e detalhe somem depois da limpeza | Decimação e novo bake no Blender sobre personagem gerado | Remalha e bake do próprio gerador, com limite de faces |
 | Equipamento com cara de parafusado | Capacete e proteções modelados à parte | Equipamento vestido já nas imagens de referência |
+| Rosto realista demais para o estilo do resto do corpo | Corpo inteiro numa geração só; o rosto ocupa poucos pixels da folha | Cabeça gerada à parte, de vistas em close, e emenda escondida no pescoço |
+| Modelo legível, mas com cara de cera derretida | Superfície mole do gerador | Refino em rodadas com revisor separado, nota alvo e teto de rodadas |
 | Botas apontando para trás | Pé invertido no modelo | Girar o pé 180 graus antes do rig |

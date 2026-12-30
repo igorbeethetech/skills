@@ -52,6 +52,11 @@ Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30
 | Nagi, sobre vídeo de Caligo Tempestas | Peso do disparo pelo custo de quem atira, em cinco peças (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138150999043026946 |
 | Nagi, sobre vídeo de Halite | Parte macia que amassa guardando o volume, com teste em esfera (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138225879490912367 |
 | Nagi | 14 ferramentas abertas de pixel art em 3D e câmera alinhada à grade (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138179147407257761 |
+| Mike Yan | Efeito de tinta: do vídeo gerado à folha transparente, com o tempo ajustado na engine (texto completo; vídeo não assistido; radar de 30/12/2026, segunda execução) | https://x.com/mikewty/status/2138381554326065447 |
+| Scott Foster | Cabeça gerada à parte e medida da silhueta de frente, de 71% para 92% (texto completo e respostas) | https://x.com/scottyfost/status/2138325515505197445 |
+| Captain Swish | Refino de modelo gerado em rodadas, com revisor separado, nota alvo e teto (texto completo; imagem de antes e depois não analisada) | https://x.com/_captainswish/status/2138328885414531140 |
+| CuteGuy, sobre o Dotomata de zeikar | Folha de sprites a partir de uma pose, com rig 2D em pixel inteiro e conferências (texto completo; repositório não lido) | https://x.com/cutetoxicguy/status/2138273910810636387 |
+| Yolwoocle | Cena 2D no Godot: água, nuvem sombreada pela inclinação do ruído, grama por instâncias (fio completo; vídeos sem fala, não vistos) | https://x.com/yolwoocle_/status/2138297802589425877 |
 
 ## Páginas da web lidas por inteiro
 
@@ -88,3 +93,5 @@ Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30
 - Cayden: artigo em inglês "How I Built a Pixel Game in 10 Days", com o repositório nb3-pixel-craft. Só o começo foi lido: https://x.com/Cayden970207/status/2137563798101970977
 - After The Wind: cutscene de anime no motor com Gaussian splats animados e um codec sem perdas (WindSplat) que levou 94 segundos de 2,15 GB para 446 MB. Lido em 30/12/2026 e deixado de fora pelo limite de cinco técnicas: https://x.com/afterthewinddev/status/2137957098772115602
 - Nagi: 16 jogos de navegador abertos, cada um com a constante que muda a sensação (gravidade de 1,62 para 9,81 leva o tempo no ar de 2,62 s para 0,51 s). Lido em 30/12/2026 e deixado de fora pelo limite de cinco técnicas: https://x.com/nagi_aiwatch/status/2138070064444084716
+- rewind: curta em Blender com uma cena por plano, lista de planos escrita antes, e a mesma montanha e o mesmo sol nos dois planos espelhados. Lido em 30/12/2026 e deixado de fora pelo limite de cinco técnicas: https://x.com/rewind02/status/2138316215042851205
+- Rion Wu: artigo de 29/12/2026 sobre um jogo 3D de navegador em seis capítulos feito em 17 dias (83 modelos, rig, VFX de chefe, mais de 400 testes por agente). Não lido; citado por Maren em https://x.com/maren_arc/status/2138342571109712385
