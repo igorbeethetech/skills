@@ -62,6 +62,12 @@ Para aprender desmontando, ele indica os projetos de demonstração oficiais do 
 
 O uso de cada uma está nos guias `02-modelos-3d.md` e `10-texturas.md`.
 
+### Pacote aberto de skills de jogo
+
+O condz indica o repositório `gamedev-skills/awesome-gamedev-agent-skills`: 82 skills de desenvolvimento de jogos para agentes, com exemplos em Godot, Unity e Phaser, entre outras engines. Para acabamento ele destaca cinco: `game-feel`, `audio-design`, `camera-systems`, `input-systems` e `game-visuals`. Em 30/12/2026 o repositório aparecia no GitHub com licença Apache-2.0 e atualização no mesmo dia; só os dados da página foram conferidos, o conteúdo das skills não foi lido.
+
+Antes de instalar: skill é instrução que o agente segue dentro do seu projeto. Leia as que for usar, instale só essas e compare com o que este guia já diz. O comando de instalação está no artigo e na página do repositório, e não foi copiado aqui. Fonte: https://x.com/condzxyz/status/2138294800382136345
+
 ## Quando quebra
 
 | Sintoma | Causa provável | Correção |

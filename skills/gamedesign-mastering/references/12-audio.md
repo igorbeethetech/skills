@@ -1,6 +1,6 @@
 # Áudio
 
-Nos fluxos estudados, o áudio é uma etapa barata e tardia, com uma ferramenta por função. Este é o guia mais raso da skill: faltam fontes boas sobre mixagem, prioridade entre sons e áudio reativo. Fontes: rewind, Kevin Ngo.
+Nos fluxos estudados, o áudio é uma etapa barata e tardia, com uma ferramenta por função. Este é o guia mais raso da skill: faltam fontes boas sobre mixagem, prioridade entre sons e áudio reativo. Fontes: rewind, Kevin Ngo, condz.
 
 ## Uma ferramenta por função
 
@@ -21,11 +21,21 @@ Nos fluxos estudados, o áudio é uma etapa barata e tardia, com uma ferramenta 
 
 Um espectrograma é a figura de um som: o tempo corre da esquerda para a direita e a altura, de baixo para cima. Descreva cada som como formas (uma linha fina subindo, um risco vertical brilhante, faíscas espalhadas), peça a imagem a um modelo de imagem e converta em áudio com um script. Serve para efeitos curtos e estilizados; relato de um único projeto.
 
+## Variação, volume e navegador
+
+Do mesmo artigo do condz sobre game feel, que resume uma skill aberta de áudio (não testado aqui):
+
+- **Variação.** Para passo, golpe e clique, use várias gravações do mesmo som e mude um pouco o tom e o volume a cada vez. O passo que repete sempre igual é o que mais cansa.
+- **Alvo de volume.** Perto de -18 LUFS para celular e -24 LUFS para console e PC.
+- **Música que muda no combate.** A trilha troca de estado com a ação, em vez de tocar igual o tempo todo.
+- **Jogo de navegador.** Teste o primeiro som depois de um clique e depois de trocar de aba. São os dois momentos em que o áudio costuma sumir.
+
+Fonte: https://x.com/condzxyz/status/2138294800382136345
+
 ## O que ainda falta estudar
 
-- Mixagem e volume relativo entre música, efeitos e voz.
+- Mixagem e volume relativo entre música, efeitos e voz, além do alvo geral de volume acima.
 - Prioridade: o que cala quando muitos sons tocam juntos.
-- Variação: vários arquivos por efeito, com tom e volume sorteados, para não cansar.
 - Áudio reativo ao gameplay.
 
 Se a `game-dev-studio` estiver disponível, o guia de áudio e o `audio_loop.py` dela cobrem cortes, nivelamento e fechamento de loops.

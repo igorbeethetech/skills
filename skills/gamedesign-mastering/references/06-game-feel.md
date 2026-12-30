@@ -1,6 +1,6 @@
 # Game feel
 
-Feedback de acerto melhora o jogo mesmo quando o jogador não percebe por quê. Tem dose: em excesso cansa e dá dor de cabeça. Fontes: André Cardoso (vídeo lido quadro a quadro), respostas do thread, Daniel Holden, Kevin Ngo, Nagi.
+Feedback de acerto melhora o jogo mesmo quando o jogador não percebe por quê. Tem dose: em excesso cansa e dá dor de cabeça. Fontes: André Cardoso (vídeo lido quadro a quadro), respostas do thread, Daniel Holden, Kevin Ngo, Nagi, condz.
 
 ## Camadas, uma por vez
 
@@ -31,6 +31,40 @@ Rastro e faíscas ficam para depois. Duas conferências do relato:
 - **Multidão.** Se num golpe em muitos inimigos eles somem da tela, baixe primeiro o tremor de câmera e o flash, antes de mexer no resto.
 
 Fonte: https://x.com/nagi_aiwatch/status/2138255292215562636
+
+## Três tamanhos de evento, com números de partida
+
+O condz resume num artigo os números de uma skill aberta de game feel (não testado aqui). A ideia: separar os eventos do jogo em três tamanhos e dar a cada um uma faixa fixa, para o golpe crítico ficar maior que o golpe comum no jogo inteiro. O tremor vai de 0 a 1.
+
+| Tamanho | Tremor | Pausa de impacto | Partículas | Exemplos |
+|---|---|---|---|---|
+| Pequeno | 0,1 a 0,2 | Nenhuma | 0 a 4 | Passo, moeda |
+| Médio | 0,3 a 0,5 | 0,04 a 0,06 s | 6 a 12 | Golpe, pouso |
+| Grande | 0,7 a 1 | 0,10 a 0,15 s | 20 a 40 | Crítico, chefe, explosão |
+
+Ordem para acertar um evento, começando por um só (o golpe normal, por exemplo):
+
+1. Jogue com os efeitos desligados e veja se o comando responde na hora. Se houver atraso, conserte antes: efeito não esconde atraso.
+2. Ponha o som.
+3. Ponha o clarão e a pausa.
+4. Ponha o tremor por último, e fraco.
+5. Jogue cinco minutos seguidos. O que cansar, diminua.
+
+Peça um efeito por vez, com antes e depois de cada um.
+
+Erros que a skill citada já avisa:
+
+- **Tremer o personagem no lugar da câmera.** A mira e a colisão saem do lugar.
+- **Pausa que não termina.** O relógio da pausa parou junto com o jogo. A pausa de impacto precisa de um relógio que não dependa do tempo do jogo.
+- **Dois golpes seguidos.** O fim da primeira pausa corta a segunda.
+- **Pausa acima de 0,15 s.** Parece travamento.
+- **Efeito forte em passo e moeda.** Cansa e esconde os golpes.
+
+Opções que não podem faltar: controle de tremor de 0 a 100%, opção de reduzir clarões (no máximo três clarões fortes por segundo) e golpe que dá para entender com o som desligado.
+
+Tarefa de bom tamanho para um dia de agente: um efeito só visual, que não muda nada no combate. O exemplo do artigo é um rastro de dash diferente para cada classe.
+
+O pacote de onde vêm esses números está em `14-modelos-e-ferramentas.md`. Fonte: https://x.com/condzxyz/status/2138294800382136345
 
 ## Dose
 
@@ -78,3 +112,6 @@ A fonte traz cinco prompts prontos para colar num agente. Não estão copiados a
 - Algum movimento de câmera ou UI dá tranco na emenda?
 - O acerto é legível sem som e também só pelo som?
 - Com chama e fumaça escondidas, o disparo ainda parece pesado?
+- O tremor está na câmera, e não no personagem?
+- A pausa de impacto termina mesmo com o jogo pausado, e dois golpes seguidos não cortam a pausa um do outro?
+- Crítico, golpe comum e passo ficam em tamanhos claramente diferentes?
