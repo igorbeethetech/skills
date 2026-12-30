@@ -25,7 +25,7 @@ Um espectrograma é a figura de um som: o tempo corre da esquerda para a direita
 
 Do mesmo artigo do condz sobre game feel, que resume uma skill aberta de áudio (não testado aqui):
 
-- **Variação.** Para passo, golpe e clique, use várias gravações do mesmo som e mude um pouco o tom e o volume a cada vez. O passo que repete sempre igual é o que mais cansa.
+- **Variação.** Para passo, golpe e clique, use várias gravações do mesmo som e mude um pouco o tom e o volume a cada vez. Assim o passo não soa sempre igual.
 - **Alvo de volume.** Perto de -18 LUFS para celular e -24 LUFS para console e PC.
 - **Música que muda no combate.** A trilha troca de estado com a ação, em vez de tocar igual o tempo todo.
 - **Jogo de navegador.** Teste o primeiro som depois de um clique e depois de trocar de aba. São os dois momentos em que o áudio costuma sumir.
