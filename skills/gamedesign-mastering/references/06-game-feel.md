@@ -1,6 +1,6 @@
 # Game feel
 
-Feedback de acerto melhora o jogo mesmo quando o jogador não percebe por quê. Tem dose: em excesso cansa e dá dor de cabeça. Fontes: André Cardoso (vídeo lido quadro a quadro), respostas do thread, Daniel Holden, Kevin Ngo.
+Feedback de acerto melhora o jogo mesmo quando o jogador não percebe por quê. Tem dose: em excesso cansa e dá dor de cabeça. Fontes: André Cardoso (vídeo lido quadro a quadro), respostas do thread, Daniel Holden, Kevin Ngo, Nagi.
 
 ## Camadas, uma por vez
 
@@ -13,6 +13,24 @@ Sobre a mesma cena de combate, some uma camada de cada vez e compare:
 5. mudança de câmera (aproximação, enquadramento do golpe).
 
 Feche com um antes e depois. Somar tudo de uma vez esconde qual camada está ajudando.
+
+## Reação do alvo antes da animação do ataque
+
+Relato do Nagi sobre um vídeo de 64 segundos do desenvolvedor coreano FoundDogsMind (não testado aqui; o vídeo não foi assistido, só o texto): um golpe triplo de espada em pixel art ganha peso com dez camadas somadas uma a uma, sem trocar um quadro da animação da espada. A leitura dele: quando dizem que o golpe está fraco, desconfie primeiro da reação de quem apanha, e só depois do movimento de quem bate.
+
+Ordem sugerida, porque nenhuma das quatro pede arte nova:
+
+1. o inimigo pisca em branco;
+2. o inimigo é empurrado para trás;
+3. som de acerto;
+4. pausa de impacto.
+
+Rastro e faíscas ficam para depois. Duas conferências do relato:
+
+- **Mudo e só som.** Rode a cena uma vez sem som e uma vez de olhos no som. Nas duas tem que dar para dizer que o golpe acertou.
+- **Multidão.** Se num golpe em muitos inimigos eles somem da tela, baixe primeiro o tremor de câmera e o flash, antes de mexer no resto.
+
+Fonte: https://x.com/nagi_aiwatch/status/2138255292215562636
 
 ## Dose
 
@@ -38,9 +56,25 @@ Emendar dois tweens zera a velocidade na junção e aparece como tranco na câme
 - **Ação sobreposta.** Quando o personagem se abaixa, a cabeça lidera, a gola segue e o cabo continua balançando. Partes diferentes param em tempos diferentes.
 - **Escala com massa.** Ao mudar o tamanho de um objeto físico, mude a massa com o volume e mantenha-o apoiado na superfície.
 
+### O peso de um tiro está no custo de quem atira
+
+Relato do Nagi sobre o jogo em desenvolvimento Caligo Tempestas, um robô com canhão que roda no navegador (não testado aqui; números do relato): explosão maior não dá peso. O peso aparece no que o disparo cobra de quem dispara. Cinco peças, nesta ordem:
+
+1. **Recuo no corpo inteiro.** Um impulso único no ponto de fixação da arma, contra a direção do tiro, que passa para tronco, quadril e pernas com um pequeno atraso em cada um; a carga nas costas balança por último. Sem isso, as outras quatro não salvam.
+2. **Postura muda o recuo.** Três estados (andando, parado, firmado no chão) com multiplicadores diferentes. O relato sugere começar em 1,0, 0,6 e 0,3 e deixar o tombo só para o tiro andando. No vídeo do autor do jogo, o corpo balança cerca de 1,6 s em pé e 0,8 s firmado.
+3. **Luz do disparo.** Uma luz pontual na boca do canhão que ilumina o chão e o próprio robô, sobe em uns dois quadros e some em até 0,15 s. Chama sem luz parece adesivo.
+4. **Efeito de contato separado.** A poeira ou neve do disparo e a do corpo batendo no chão são dois efeitos, cada um no seu instante e no seu ponto de contato.
+5. **Tempo de recuperação.** Levantar em etapas, sem aceitar movimento nem novo disparo até os dois pés tocarem o chão. O vídeo usa cerca de 7,5 s; para jogo controlado pelo jogador, o relato sugere começar em 3 s.
+
+Como conferir: mesma cena, mesma câmera, um disparo, uma peça alterada por vez, gravando antes e depois. Compare sem som. No fim, esconda chama e fumaça: o tiro ainda tem que parecer pesado e a direção dele tem que ser legível. Confira também se a taxa de quadros não caiu.
+
+A fonte traz cinco prompts prontos para colar num agente. Não estão copiados aqui; leia na fonte e escreva o seu a partir do brief do projeto. Fonte: https://x.com/nagi_aiwatch/status/2138150999043026946
+
 ## Conferência
 
 - Cada camada melhora a leitura do golpe em teste com jogador?
 - Dá para jogar dez minutos sem cansar?
 - O comando apertado "quase na hora" é aceito?
 - Algum movimento de câmera ou UI dá tranco na emenda?
+- O acerto é legível sem som e também só pelo som?
+- Com chama e fumaça escondidas, o disparo ainda parece pesado?

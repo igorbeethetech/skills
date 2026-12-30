@@ -39,17 +39,17 @@ Abra só o guia que a tarefa pede.
 
 | Sintoma ou pedido | Leia |
 |---|---|
-| Como organizar o trabalho, briefs, onde gastar tokens | `references/01-ciclo-e-briefs.md` |
+| Como organizar o trabalho, briefs, onde gastar tokens, agente testando o jogo | `references/01-ciclo-e-briefs.md` |
 | Peças flutuando, segundo rosto, adereço fundido na mão, modelo pesado | `references/02-modelos-3d.md` |
-| Roupa estica, espinho no casaco, arma atravessa os dedos, capa dura | `references/03-rig-e-pesos.md` |
+| Roupa estica, espinho no casaco, arma atravessa os dedos, capa dura, parte macia que some ao ser apertada | `references/03-rig-e-pesos.md` |
 | Pé desliza, loop não fecha, joelho torce, mão dura ao segurar algo, animação por vídeo sai torta | `references/04-animacao.md` |
 | Onde e quando pôr efeito, efeito polui a tela, golpe sem impacto visual | `references/05-vfx.md` |
-| Controle "duro", golpe sem peso, objeto parece flutuar | `references/06-game-feel.md` |
+| Controle "duro", golpe ou tiro sem peso, objeto parece flutuar | `references/06-game-feel.md` |
 | Câmera treme, atravessa parede, perde o jogador, enquadra mal | `references/07-camera.md` |
 | Quando usar cutscene, como emendar com o jogo, trailer | `references/08-cutscenes.md` |
 | Render chapado ou cinza, cena sem leitura, cenário com cara de teste | `references/09-luz-e-render.md` |
 | Textura borrada ao lado de outra nítida, estilo que não combina | `references/10-texturas.md` |
-| Sprite pisca, vaza, deriva; pixel art "sujo"; cena isométrica torta | `references/11-sprites-2d.md` |
+| Sprite pisca, vaza, deriva; pixel art "sujo"; cena isométrica torta; pixel art 3D que pisca com a câmera | `references/11-sprites-2d.md` |
 | Música, efeitos sonoros, voz | `references/12-audio.md` |
 | Qual modelo de IA usar em cada tarefa, ferramenta aberta para a tarefa que travou, custos relatados | `references/14-modelos-e-ferramentas.md` |
 | Lista de testes com critério de aprovação | `references/13-experimentos.md` |

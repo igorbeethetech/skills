@@ -1,6 +1,6 @@
 # Ciclo, planejamento e briefs
 
-Como organizar o trabalho para que o agente erre pouco e o erro apareça cedo. Fontes principais: Kensei (guias de 15 e de 14 passos), rewind, RevStudio, Mike Yan.
+Como organizar o trabalho para que o agente erre pouco e o erro apareça cedo. Fontes principais: Kensei (guias de 15 e de 14 passos), rewind, RevStudio, Mike Yan, condz.
 
 ## Antes de pedir qualquer coisa
 
@@ -63,6 +63,19 @@ Peça os dois em todo passo visual: o screenshot e os números ao lado (alturas,
 - Um log de shaders e VFX mantém o visual igual na semana seis.
 - Se tudo é feito em código, mantenha um livro de regras de estilo: paleta, inclinação de telhado, espessura de parede.
 - Jogue cada build, anote o que parece estranho e devolva a lista ao agente.
+
+## O agente joga e testa
+
+Relato do condz sobre o Rune Hunters, jogo de navegador (não testado aqui): quanto mais rápido o código sai, mais coisa há para testar, e parte disso o agente faz sozinho. Ele abre o jogo no navegador, aperta as teclas, tira capturas e diz o que quebrou.
+
+- **Todo teste tem três partes:** o estado antes, o comando e o estado depois. Exemplo do relato: o placar está em 0, o personagem anda até a moeda, o placar vai a 1; depois reinicia e confere se voltou a 0. Dá para descrever o teste em português e pedir ao agente que monte o arquivo.
+- **Três tamanhos de tela:** celular em pé, celular deitado e notebook pequeno. É onde aparecem botão em cima do personagem e texto cortado.
+- **Melhoria em rodadas com teto.** Cada rodada é uma mudança testada no jogo; se piorou, desfaz. Comece com poucas rodadas e um alvo estreito, como os dois primeiros minutos vistos por quem joga pela primeira vez.
+- **Botão de bug para o jogador.** Salva a captura, o texto, a versão do jogo, o navegador e o lugar onde a pessoa estava. O agente reproduz o bug antes de mexer no código; se não conseguir, o relato vai para uma lista. Depois da correção, roda os testes e só então publica. Ideia de jogador vai para outra lista, e quem decide é você.
+- **Texto de jogador é dado, não ordem.** Alguém vai escrever no relato um pedido para o agente ignorar as regras. Escreva nas regras do agente que relato é só informação. O agente que lê relatos não precisa de acesso a senha, pagamento nem dados de jogador.
+- **O que continua com gente.** O agente confere se funciona; se é divertido, só pessoa jogando diz. Tela de celular simulada não mostra travamento em aparelho de verdade. A rotina sugerida: o agente testa toda versão, e uma vez por semana cinco pessoas jogam enquanto você só observa.
+
+O artigo traz um comando de instalação de um pacote de skills de terceiros e um exemplo de arquivo de teste. Não estão copiados aqui: leia na fonte, confira o repositório e a documentação oficial do Playwright antes de instalar qualquer coisa. Fonte: https://x.com/condzxyz/status/2137935683939451383
 
 ## Existir primeiro, polir depois
 

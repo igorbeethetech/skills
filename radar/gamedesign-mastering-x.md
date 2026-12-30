@@ -19,6 +19,7 @@ Só técnica concreta, com passo que dá para repetir e critério para saber se 
 
 ## Última execução
 
+- 2026-12-30 (execução agendada de 29/12, rodada às 13:03 UTC do dia 30): 14 posts lidos, 5 técnicas, experimentos 44 a 48. Entraram: reação do alvo antes da animação do ataque e peso do disparo pelo custo de quem atira (guia 06), amassar guardando o volume (guia 03), pixel art 3D com câmera alinhada à grade (guia 11) e o agente que joga e testa o jogo (guia 01). Itens salvos sem post novo. Cortes vistos nas listas e não abertos, pelo limite de 15 leituras: efeitos 3D abertos do Nagi (2137854143179989061), simulação de rio do Nagi (2138242280821842324), Index-AniSora no Fumi Shingai (2138107778770280886).
 - 2026-12-28 (à mão, a pedido do Igor): duas listas do Nagi viraram a seção de ferramentas abertas do guia 14 e os experimentos 39 a 43.
 - 2026-12-28 (primeira execução agendada, 22:44 UTC): 13 posts lidos, 5 técnicas, experimentos 34 a 38. Entraram: personagem sem tocar na malha e prop com varredura de folga (guia 02, com uma nota no 03), compressão KTX2 (guia 10), pivô do sprite nas solas (guia 11) e divisão do trabalho entre modelos (guia 14, novo). Itens salvos sem post novo; linha do tempo "Seguindo" sem técnica.
 - 2026-12-28: arquivo criado à mão, junto com o artigo do condz e a dica do Handcraft.
@@ -37,3 +38,12 @@ Os posts usados estão em `skills/gamedesign-mastering/references/fontes.md`. Aq
 | 2026-12-28 | https://x.com/FumiShingai/status/2137352688392442118 | Anúncio do motor de física Physika para Blender; vitrine, sem método para jogo |
 | 2026-12-28 | https://x.com/Axylusion/status/2137647022660563055 | Resumo de artigo de 23/12 da ElevenCreative; passos gerais já cobertos pelo ciclo |
 | 2026-12-28 | https://x.com/AllanBSFervcq/status/2137382438716252320 | Anúncio do Agent Sprite Forge; sem método além do que o guia 11 já diz |
+| 2026-12-30 | https://x.com/afterthewinddev/status/2137957098772115602 | Boa técnica (cutscene de anime com Gaussian splats e codec próprio); fora pelo limite de 5, anotada em "Ainda na fila" |
+| 2026-12-30 | https://x.com/nagi_aiwatch/status/2138070064444084716 | Boa lista (16 jogos abertos e a constante que muda a sensação); fora pelo limite de 5, anotada em "Ainda na fila" |
+| 2026-12-30 | https://x.com/0xKense1/status/2137904785269436886 | Lista patrocinada de 13 repositórios para personagem 3D; sem passo nem critério, e o método está no artigo de novembro já usado |
+| 2026-12-30 | https://x.com/condzxyz/status/2138245951374426556 | Anúncio do vídeo do Rune Hunters; a divisão entre modelos já está no guia 14 |
+| 2026-12-30 | https://x.com/Sonecarox/status/2137924878900850703 | Comparação Magi2 contra Kling 4.5 só dentro do vídeo; texto sem números, vídeo não assistido |
+| 2026-12-30 | https://x.com/KyeonghoonM/status/2137745676947906941 | Vitrine de um efeito de escudo no Unreal; as camadas só aparecem no vídeo, sem método escrito |
+| 2026-12-30 | https://x.com/ai_deadgen/status/2137887729740398676 | Comparação de cinco rotas locais de personagem com rig; só a primeira metade lida, e ela repete o guia 02 (malha fundida, sem esqueleto) |
+| 2026-12-30 | https://x.com/webtkdev/status/2138207213772497219 | Resumo de um pacote de 20 skills (GameDev Craft); conselhos de brief e de divisão já cobertos nos guias 01 e 14 |
+| 2026-12-30 | https://x.com/nicky_tengku/status/2138249148239614120 | Opinião sobre o esforço humano num jogo com IA; sem método |
