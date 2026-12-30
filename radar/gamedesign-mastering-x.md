@@ -19,6 +19,7 @@ Só técnica concreta, com passo que dá para repetir e critério para saber se 
 
 ## Última execução
 
+- 2026-12-30 (execução agendada de 30/12, 22:44 UTC): 10 posts lidos, 5 técnicas, experimentos 52 a 56. Entraram: efeito tirado de vídeo gerado em folha transparente (guia 05), cabeça gerada à parte e refino com revisor separado (guia 02), rig 2D em pixel inteiro a partir de uma pose (guia 11) e céu, água e grama 2D com paleta curta no Godot (guia 09). Itens salvos sem post novo; linha do tempo "Seguindo" sem técnica. Vistos nas listas e não abertos: armaduras modulares do After The Wind (2138324565982101508), pipeline de cena do Cos 2a (2138283806004007363), artigo sobre cena 3D com cara de filmagem (IB2OJUBzE273682, 2138314268831625446), baú low-poly no Meshy (NotInYourFeed, 2138372051245334883), artigo de Alex Vega (2138289372940447887).
 - 2026-12-30 (à mão, a pedido do Igor): artigo do condz sobre game feel entrou nos guias 06, 12 e 14, com os experimentos 49 a 51.
 - 2026-12-30 (execução agendada de 29/12, rodada às 13:03 UTC do dia 30): 14 posts lidos, 5 técnicas, experimentos 44 a 48. Entraram: reação do alvo antes da animação do ataque e peso do disparo pelo custo de quem atira (guia 06), amassar guardando o volume (guia 03), pixel art 3D com câmera alinhada à grade (guia 11) e o agente que joga e testa o jogo (guia 01). Itens salvos sem post novo. Cortes vistos nas listas e não abertos, pelo limite de 15 leituras: efeitos 3D abertos do Nagi (2137854143179989061), simulação de rio do Nagi (2138242280821842324), Index-AniSora no Fumi Shingai (2138107778770280886).
 - 2026-12-28 (à mão, a pedido do Igor): duas listas do Nagi viraram a seção de ferramentas abertas do guia 14 e os experimentos 39 a 43.
@@ -48,3 +49,8 @@ Os posts usados estão em `skills/gamedesign-mastering/references/fontes.md`. Aq
 | 2026-12-30 | https://x.com/ai_deadgen/status/2137887729740398676 | Comparação de cinco rotas locais de personagem com rig; só a primeira metade lida, e ela repete o guia 02 (malha fundida, sem esqueleto) |
 | 2026-12-30 | https://x.com/webtkdev/status/2138207213772497219 | Resumo de um pacote de 20 skills (GameDev Craft); conselhos de brief e de divisão já cobertos nos guias 01 e 14 |
 | 2026-12-30 | https://x.com/nicky_tengku/status/2138249148239614120 | Opinião sobre o esforço humano num jogo com IA; sem método |
+| 2026-12-30 | https://x.com/rewind02/status/2138316215042851205 | Boa técnica (curta em Blender, uma cena por plano e lista de planos antes); fora pelo limite de 5, anotada em "Ainda na fila" |
+| 2026-12-30 | https://x.com/TokenGremlin/status/2138359839491580193 | Lista de 11 pedidos prontos (retopologia, PBR, IK, KTX2, bot que joga); tudo já está nos guias 01, 02, 04, 09 e 10, sem passo nem critério novo |
+| 2026-12-30 | https://x.com/topkpop/status/2138379722761355533 | Lista de ferramentas de um jogo de terror; diz que o monstro deslizava, sem dizer como resolveu |
+| 2026-12-30 | https://x.com/maren_arc/status/2138342571109712385 | Comentário sobre um submarino montado em 20 peças geradas; sem passo nem critério, e o método está no artigo do Rion Wu, anotado em "Ainda na fila" |
+| 2026-12-30 | https://x.com/chongdashu/status/2138307610889887983 | Vitrine de um anime do Kling refeito jogável no Unreal; sem método escrito |

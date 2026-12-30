@@ -1,6 +1,6 @@
 # Sprites, pixel art e 2D
 
-Modelo de imagem acerta a aparência e erra o movimento; modelo de vídeo acerta o movimento. Quem tenta folhas de sprite direto por imagem esbarra em pernas de caminhada que nunca saem certas. Fontes: LayrKits, Kevin Ngo (vídeo com legenda), Kimo, Chong-U, Cayden, Startracker.
+Modelo de imagem acerta a aparência e erra o movimento; modelo de vídeo acerta o movimento. Quem tenta folhas de sprite direto por imagem esbarra em pernas de caminhada que nunca saem certas. Fontes: LayrKits, Kevin Ngo (vídeo com legenda), Kimo, Chong-U, Cayden, Startracker, CuteGuy (sobre o Dotomata).
 
 ## Três defeitos de sprite gerado
 
@@ -27,6 +27,18 @@ Se a animação parecer presa no loop, os últimos quadros estão parecidos dema
 Relato de Silen, com um teste desenhado para isso (não testado aqui): duas poses do mesmo personagem, em pé e agachado, com os mesmos desenhos. O quadro agachado é 16 pixels mais baixo. Com o pivô no centro de cada quadro, a engine alinha os centros, e as botas do agachado sobem 8 pixels: o personagem flutua ao agachar. Com o pivô na linha das solas, os pés ficam no chão nas duas poses.
 
 Regra: em personagem que pisa no chão, o pivô de todo quadro fica na linha das solas, no meio dos pés, e o script que monta a folha grava esse ponto por quadro. Vale para qualquer troca entre poses de alturas diferentes (agachar, pular, cair, atacar com a arma erguida). Para conferir, meça a linha mais baixa de pixels opacos de cada quadro já posicionado pelo pivô: ela deve ser a mesma em todas as poses apoiadas no chão. Fonte: https://x.com/silenbuilds/status/2137561787490857348
+
+## Uma pose, um rig 2D e passos de pixel inteiro
+
+Relato de CuteGuy sobre o Dotomata, projeto aberto de zeikar (não testado aqui; o repositório não foi lido). É a versão com método da rota "sprites animados com rig" citada em "Outras rotas": o modelo de imagem desenha uma pose só, e o movimento vem de um rig 2D que desloca as partes em passos de pixel inteiro, então não nasce pixel novo nem cor nova entre os quadros.
+
+1. **Uma pose de base:** personagem de lado, virado para a direita, em pé. Aprovar antes de seguir.
+2. **Reduzir à grade e à paleta do jogo,** e só então separar as partes (cabeça, tronco, membros, equipamento), gravando a posição de cada junta.
+3. **Modelos de movimento reaproveitáveis:** parado, ataque, dano e queda; conforme o personagem, guarda, piscar, andar e correr. Personagens novos usam os mesmos modelos, e por isso o tempo do ataque fica igual entre variantes (um guarda com outro capacete e outro escudo).
+4. **Conferências automáticas:** linha dos pés que muda de altura, cor fora da paleta, pixel semitransparente e desenho encostando na borda do quadro.
+5. **O que sai:** folha PNG transparente, máscara de silhueta (para o clarão de dano) e um JSON de movimento com posição e tempo por quadro. Como a pose aprovada e os modelos ficam no controle de versão, a folha pode ser refeita a partir das fontes.
+
+Limite previsível: o rig move partes rígidas. Serve a personagem pequeno e de lado; giro de tronco, capa e cabelo solto pedem quadros desenhados ou a rota por vídeo. O projeto traz plugins e uma ferramenta de linha de comando; veja o repositório indicado na fonte e leia a licença antes de instalar. Experimento 55. Fonte: https://x.com/cutetoxicguy/status/2138273910810636387
 
 ## Limpeza de pixel art
 
@@ -95,6 +107,7 @@ Ele avisa que o código é aberto, mas os assets de exemplo têm direitos própr
 |---|---|---|
 | Personagem treme no lugar | Quadros derivam ou foram recortados | Não recortar; ancorar e normalizar por script |
 | Personagem sobe ou afunda ao agachar ou trocar de pose | Pivô no centro do quadro, e os quadros têm alturas diferentes | Pivô na linha das solas, gravado por quadro |
+| Cor nova ou pixel meio transparente aparece entre quadros da animação | Partes giradas ou movidas em fração de pixel | Mover as partes em passos de pixel inteiro e conferir paleta e alfa por script |
 | Pixels de tamanhos diferentes | Imagem gerada fora de grade | Achar a grade e reconstruir |
 | Cores piscam entre quadros | Paleta por quadro | Paleta compartilhada entre quadros |
 | Loop parece preso | Fim parecido demais com o começo | Cortar os últimos quadros |

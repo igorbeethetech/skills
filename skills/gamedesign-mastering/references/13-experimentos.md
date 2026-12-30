@@ -15,6 +15,8 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 34 | Personagem gerado: remalha e bake do gerador contra decimação e bake no Blender, com o equipamento já nas referências | No orçamento de triângulos, o rosto e o detalhe de superfície ficam iguais ou melhores lado a lado na câmera do jogo, sem editar a malha | A testar |
 | 35 | Prop por código com peças que giram: origem no eixo e varredura de folga em passos de 5 graus | Zero sobreposições fora da zona do eixo numa volta inteira de cada peça móvel | A testar |
 | 46 | Esfera maciça apertada entre duas placas até metade da altura, com e sem correção de volume | Durante o aperto o volume fica em 90% ou mais e a largura é claramente maior que na versão sem correção, sem atravessar a placa; dois segundos depois de solta, a altura volta a 95% a 105% | A testar |
+| 53 | Cabeça gerada à parte, de vistas em close, contra o personagem inteiro numa geração só | A sobreposição da silhueta de frente com a da arte (interseção sobre união das máscaras) sobe pelo menos 10 pontos, o rosto fica no estilo da arte e a emenda do pescoço não aparece na câmera do jogo | A testar |
+| 54 | Refino de um modelo gerado em rodadas, com revisor separado, nota alvo de 90 e parada na nona rodada | A nota chega a 90 em até 9 rodadas e, num lado a lado às cegas na câmera do jogo, a pessoa escolhe o modelo refinado; tempo e custo anotados | A testar |
 
 ## Animação
 
@@ -42,6 +44,7 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 45 | Peso do disparo pelo custo de quem atira: recuo no corpo, três posturas, luz do disparo, contato separado, recuperação | Com chama e fumaça escondidas e sem som, dá para dizer a direção do tiro e distinguir as três posturas lado a lado; a taxa de quadros não cai | A testar |
 | 49 | Três tamanhos de evento com as faixas de partida (tremor, pausa, partículas) | Quem joga aponta o crítico como maior que o golpe comum, e ninguém reclama de cansaço em cinco minutos seguidos | A testar |
 | 50 | Pausa de impacto com relógio próprio: dois golpes seguidos e pausa do jogo no meio | Toda pausa termina, nenhuma passa de 0,15 s e a segunda não é cortada pela primeira | A testar |
+| 52 | Efeito tirado de vídeo gerado: quadros isolados numa folha transparente e tempo ajustado na engine | Sobre fundo claro e sobre fundo escuro não sobra fundo nem personagem na folha; antecipação, impacto e dissipação mudam de duração na engine sem gerar vídeo novo; o quadro pausado no impacto lê sozinho | A testar |
 
 ## Render e cena
 
@@ -53,6 +56,7 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 18 | Passe de visual separado do gameplay | Aproxima da imagem de clima sem perder o orçamento de quadro | A testar |
 | 19 | Encaixe por raycast depois da decoração | Nenhum item fica acima da superfície | A testar |
 | 36 | GLB de navegador com texturas KTX2 (ETC1S na cor, UASTC no normal map) e geometria comprimida por último | Memória de textura na GPU cai pelo menos pela metade, medida na engine, sem diferença visível lado a lado nem blocos no normal map | A testar |
+| 56 | Campo de grama 2D por instâncias, com quatro números por lâmina (amplitude, velocidade, variante, cor), e nuvem sombreada pela inclinação do ruído | 6.000 lâminas com balanço a 60 fps na máquina alvo, sem cor fora da paleta; a face clara da nuvem acompanha a direção do sol quando ela muda | A testar |
 
 ## 2D
 
@@ -65,6 +69,7 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 24 | Alfa combinado em sprite com efeitos | Sem halo nem grão sob luz dinâmica | A testar |
 | 37 | Pivô na linha das solas em poses de alturas diferentes (em pé e agachado) | A linha mais baixa de pixels opacos fica na mesma altura da tela nas duas poses | A testar |
 | 47 | Cena 3D em pixel art com a câmera ortográfica alinhada à grade, contra a mesma cena sem alinhar | Numa gravação com a câmera andando de lado sobre a cena parada, a fração de pixels que piscam cai pelo menos pela metade e bordas e sombras não tremem a olho | A testar |
+| 55 | Folha de sprites a partir de uma pose, com rig 2D em passos de pixel inteiro e modelos de movimento compartilhados | Em todos os quadros: mesma linha dos pés nas poses apoiadas, zero cor fora da paleta, zero pixel semitransparente, nada encosta na borda; um segundo personagem usa os mesmos modelos com o mesmo tempo de ataque | A testar |
 
 ## Processo, câmera, cutscene e áudio
 
@@ -87,4 +92,4 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 
 ## Ordem sugerida
 
-Modelo e rig (1 a 4, 34, 35 e 46), animação (5 a 10 e 31 a 33), render (15 a 19 e 36), VFX e game feel (11 a 14, 44, 45, 49 e 50), e o restante conforme o jogo pedir.
+Modelo e rig (1 a 4, 34, 35, 46, 53 e 54), animação (5 a 10 e 31 a 33), render (15 a 19, 36 e 56), VFX e game feel (11 a 14, 44, 45, 49, 50 e 52), e o restante conforme o jogo pedir.

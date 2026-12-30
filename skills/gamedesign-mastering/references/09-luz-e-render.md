@@ -1,6 +1,6 @@
 # Luz e renderização
 
-O ganho mais barato em render é pedir a técnica pelo nome e comparar antes e depois. Fontes: Mike Yan, Kevin Ngo, rewind, Chetan Ankola, Kensei, Gogna, artigos sobre Tunic, Hades e Diablo IV (trechos).
+O ganho mais barato em render é pedir a técnica pelo nome e comparar antes e depois. Fontes: Mike Yan, Kevin Ngo, rewind, Chetan Ankola, Kensei, Gogna, Yolwoocle, artigos sobre Tunic, Hades e Diablo IV (trechos).
 
 ## Vocabulário
 
@@ -70,3 +70,15 @@ Confira sequências de quadros atrás de cintilação, z-fighting e manchas de i
 - Água 2D estilizada: ruído FBM calculado na hora, com os brilhos vindos de um limiar aplicado ao ruído, não de pintura.
 - Cristal e vidro simulados com truques de shader, sem ray tracing.
 - Sem textura, quando der: pedra, madeira, metal, tecido e chama como shaders procedurais, sem gastar crédito de geração.
+
+### Céu, água e grama de uma cena 2D com paleta curta (relato de Yolwoocle, feito à mão; não testado)
+
+O autor recriou um desenho dele no Godot com poucas cores, o que proíbe o degradê liso. O fio descreve cada peça:
+
+- **Água:** um ruído que rola somado a um degradê, mais realces para o reflexo do sol, e o resultado mapeado na paleta. A textura do ruído faz o papel do degradê.
+- **Forma da nuvem:** ruído 1D e 2D para o contorno geral, combinado com um ruído de Worley com peso, que dá o aspecto de bolhas (e cria nuvenzinhas soltas), tudo reduzido a duas cores.
+- **Sombra da nuvem:** tratar essa textura como profundidade (claro perto, escuro longe), calcular a inclinação em cada ponto e comparar com a direção do sol por produto escalar. Quanto mais a superfície encara o sol, mais clara. A camada de fundo usa a mesma forma, sem sombra.
+- **Terreno:** um polígono gerado por ruído suave, usado também como forma de colisão, em vários corpos estáticos encadeados para o campo ficar contínuo.
+- **Grama:** poucas lâminas desenhadas, balanço por shader de vértice, e o campo inteiro desenhado por instâncias (MultiMeshInstance2D). O limite é o dado por instância: cabem quatro números. Ele escolheu amplitude do balanço, velocidade do balanço, variante do desenho e índice na paleta. A cor é sorteada com peso pela altura da lâmina no morro, o que dá um degradê do claro ao escuro sem cor nova.
+
+Número do relato: 6.000 lâminas a 60 fps num notebook que o autor chama de fraco. Meça na sua máquina alvo. O projeto e o código estão ligados no fim do fio. Experimento 56. Fonte: https://x.com/yolwoocle_/status/2138297802589425877

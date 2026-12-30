@@ -1,6 +1,6 @@
 # VFX: onde, quando e como
 
-O tamanho do efeito acompanha o peso da ação no jogo: golpe básico pequeno, habilidade decisiva grande. É a regra central do guia de estilo de VFX de League of Legends (lido por um resumo de dez dicas). Outras fontes: geodraws, Kevin Ngo.
+O tamanho do efeito acompanha o peso da ação no jogo: golpe básico pequeno, habilidade decisiva grande. É a regra central do guia de estilo de VFX de League of Legends (lido por um resumo de dez dicas). Outras fontes: geodraws, Kevin Ngo, Mike Yan.
 
 ## Onde e quando
 
@@ -40,6 +40,7 @@ Pergunte de cada efeito: o que ele avisa ao jogador? Se a resposta for "nada", e
 ## Com IA
 
 - **Keyframes, vídeo, shader.** Gere quadros-chave do efeito num modelo de imagem, transforme em vídeo num modelo rápido, repita até gostar e só então peça ao agente para recriar como efeito em tempo real (shader ou partículas). Compare lado a lado.
+- **Do vídeo gerado à folha transparente (relato de Mike Yan, não testado).** Em vez de recriar o efeito em shader, ele aproveita os próprios quadros do vídeo. Os passos do relato: captura de tela do personagem na pose de preparar o golpe; um modelo de vídeo gera o golpe a partir dela, com o estilo do efeito descrito pelo material e pelo gesto (no caso dele, tinta de pincel de caligrafia sobre o piso claro da cena); o agente separa o vídeo quadro a quadro, apaga fundo e personagem e deixa só o efeito; os quadros viram uma folha de sprites com transparência. A partir daí o efeito é uma camada do jogo: posição, escala, direção e tempo são ajustados na engine, sem gerar vídeo novo. O ajuste que ele destaca é de poucos quadros: antecipação um pouco mais lenta, golpe mais rápido, impacto segurado por alguns quadros e a tinta demorando a sumir. Confira a folha sobre um fundo claro e um escuro, porque resto de fundo e borda suja só aparecem num dos dois, e pause no impacto: o quadro parado deve ler sozinho. O relato usa o Muse Video 2 e o Codex; o texto do pedido de estilo está na fonte. Experimento 52. Fonte: https://x.com/mikewty/status/2138381554326065447
 - **Efeitos por código.** Agentes escrevem bem efeitos procedurais em GLSL ou no shader da engine; dá para pedir um conjunto e escolher.
 - **O efeito também ilumina.** O flash de uma explosão deve acender o que está perto: chão, água, a parte de baixo de quem passa.
 - **Efeitos verticais em sprites** (poeira de pouso, vento de decolagem) vão como animações separadas, por cima do personagem.
