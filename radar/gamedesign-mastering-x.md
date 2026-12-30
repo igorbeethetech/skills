@@ -19,6 +19,7 @@ Só técnica concreta, com passo que dá para repetir e critério para saber se 
 
 ## Última execução
 
+- 2026-12-30 (à mão, a pedido do Igor): artigo do condz sobre game feel entrou nos guias 06, 12 e 14, com os experimentos 49 a 51.
 - 2026-12-30 (execução agendada de 29/12, rodada às 13:03 UTC do dia 30): 14 posts lidos, 5 técnicas, experimentos 44 a 48. Entraram: reação do alvo antes da animação do ataque e peso do disparo pelo custo de quem atira (guia 06), amassar guardando o volume (guia 03), pixel art 3D com câmera alinhada à grade (guia 11) e o agente que joga e testa o jogo (guia 01). Itens salvos sem post novo. Cortes vistos nas listas e não abertos, pelo limite de 15 leituras: efeitos 3D abertos do Nagi (2137854143179989061), simulação de rio do Nagi (2138242280821842324), Index-AniSora no Fumi Shingai (2138107778770280886).
 - 2026-12-28 (à mão, a pedido do Igor): duas listas do Nagi viraram a seção de ferramentas abertas do guia 14 e os experimentos 39 a 43.
 - 2026-12-28 (primeira execução agendada, 22:44 UTC): 13 posts lidos, 5 técnicas, experimentos 34 a 38. Entraram: personagem sem tocar na malha e prop com varredura de folga (guia 02, com uma nota no 03), compressão KTX2 (guia 10), pivô do sprite nas solas (guia 11) e divisão do trabalho entre modelos (guia 14, novo). Itens salvos sem post novo; linha do tempo "Seguindo" sem técnica.

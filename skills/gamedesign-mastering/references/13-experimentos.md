@@ -40,6 +40,8 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 14 | Camadas de game feel, uma por vez | Cada camada melhora a leitura do golpe | A testar |
 | 44 | Reação do alvo primeiro (pisca em branco, recuo, som, pausa de impacto), sem tocar na animação do ataque | Quem assiste diz que o golpe acertou tanto no vídeo sem som quanto só pelo som; num golpe em vários inimigos, todos continuam visíveis | A testar |
 | 45 | Peso do disparo pelo custo de quem atira: recuo no corpo, três posturas, luz do disparo, contato separado, recuperação | Com chama e fumaça escondidas e sem som, dá para dizer a direção do tiro e distinguir as três posturas lado a lado; a taxa de quadros não cai | A testar |
+| 49 | Três tamanhos de evento com as faixas de partida (tremor, pausa, partículas) | Quem joga aponta o crítico como maior que o golpe comum, e ninguém reclama de cansaço em cinco minutos seguidos | A testar |
+| 50 | Pausa de impacto com relógio próprio: dois golpes seguidos e pausa do jogo no meio | Toda pausa termina, nenhuma passa de 0,15 s e a segunda não é cortada pela primeira | A testar |
 
 ## Render e cena
 
@@ -81,7 +83,8 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 42 | Rig por IA aberto (UniRig) contra o rig automático pago, no mesmo personagem | Aresta mais esticada no teste de poses igual ou menor, com custo menor | A testar |
 | 43 | Ossos e clipes prontos pelo navegador (Mesh2Motion) como primeira animação de um personagem novo | Passa nas métricas de animação (pé, loop, salto de osso) sem edição manual | A testar |
 | 48 | Teste de três partes (estado antes, comando, estado depois, reinício) rodado pelo agente em três tamanhos de tela, mais um botão de bug | O teste falha quando o bug é posto de volta de propósito; nenhum botão cobre o personagem nem há texto cortado nas três telas; um relato com uma ordem embutida não muda o que o agente faz | A testar |
+| 51 | Áudio no navegador: primeiro som depois de um clique e depois de trocar de aba, com variação de tom e volume no passo | O som toca nas duas situações, e em vinte passos seguidos ninguém percebe repetição | A testar |
 
 ## Ordem sugerida
 
-Modelo e rig (1 a 4, 34, 35 e 46), animação (5 a 10 e 31 a 33), render (15 a 19 e 36), VFX e game feel (11 a 14, 44 e 45), e o restante conforme o jogo pedir.
+Modelo e rig (1 a 4, 34, 35 e 46), animação (5 a 10 e 31 a 33), render (15 a 19 e 36), VFX e game feel (11 a 14, 44, 45, 49 e 50), e o restante conforme o jogo pedir.

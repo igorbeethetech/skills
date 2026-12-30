@@ -47,6 +47,7 @@ Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30
 | Nagi | 20 repositórios para a base de um jogo 3D com agente (texto completo; vídeo sem fala, não visto) | https://x.com/nagi_aiwatch/status/2137404009921319067 |
 | Nagi | Mapa de 32 projetos abertos por tarefa travada, com licenças e um teste de retopologia (artigo completo, lido em japonês) | https://x.com/nagi_aiwatch/status/2134587321706274983 |
 | condz | O agente joga e testa o jogo: teste de três partes, rodadas com teto, botão de bug (artigo completo; radar de 30/12/2026) | https://x.com/condzxyz/status/2137935683939451383 |
+| condz | Game feel: três tamanhos de evento com números, ordem dos efeitos, erros, áudio e opções (artigo completo) | https://x.com/condzxyz/status/2138294800382136345 |
 | Nagi, sobre vídeo de FoundDogsMind | Peso do golpe pela reação do alvo, sem mexer na animação do ataque (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138255292215562636 |
 | Nagi, sobre vídeo de Caligo Tempestas | Peso do disparo pelo custo de quem atira, em cinco peças (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138150999043026946 |
 | Nagi, sobre vídeo de Halite | Parte macia que amassa guardando o volume, com teste em esfera (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138225879490912367 |
