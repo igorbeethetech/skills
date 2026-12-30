@@ -54,6 +54,19 @@ Ferramentas abertas citadas para isso (nenhuma testada por quem montou esta skil
 - No Blender, um addon de ossos com mola é o jeito barato de fazer capa balançar. Um personagem publicado ficou com 129 ossos, 78 só para a capa rasgada.
 - No Godot 4.4 em diante, o nó SpringBoneSimulator3D, filho do Skeleton3D, faz uma cadeia de ossos balançar em tempo real (cabelo, tecido, cauda). Esqueleto ou ossos com escala quebram o comportamento: aplique a escala na limpeza.
 
+### Amassar não é balançar
+
+Relato do Nagi, a partir de um vídeo do desenvolvedor Halite com simulação por elementos finitos fora do tempo real (não testado aqui; números do relato): osso com mola resolve a parte macia que balança. Não resolve a parte que é apertada por uma mão, uma cadeira ou uma placa, fica chata e escapa para os lados. Para isso a deformação precisa devolver o volume.
+
+No teste dele, duas esferas apertadas até metade da altura num simulador aberto de corpos moles em WebGPU: a sem correção perdeu cerca de 30% do volume e alargou só 4%; a que recebeu uma correção de volume por tetraedro, misturada a 95%, manteve 93% do volume e alargou 26%.
+
+Dois tropeços que ele relata:
+
+- **Malha oca engana a medida.** A esfera de exemplo era oca: apertar só fechava o vazio, e as duas versões pareciam iguais. Use uma malha preenchida por dentro.
+- **Correção forte não para de tremer.** Com a correção a 95%, a esfera seguia oscilando dois segundos depois de solta. Aumentar o amortecimento da velocidade a cada passo (de 0,999 para 0,99 no relato) fez a altura voltar a 99%.
+
+Antes de aplicar num personagem, passe a esfera e a placa pelos quatro pontos: fica chata, escapa para os lados, guarda o volume e volta. A fonte traz os repositórios usados e um prompt longo de modificação; não estão copiados aqui. Confira a licença e a origem dos modelos de exemplo antes de usar em produto. Fonte: https://x.com/nagi_aiwatch/status/2138225879490912367
+
 ## Quando quebra
 
 | Sintoma | Causa provável | Correção |
@@ -65,3 +78,4 @@ Ferramentas abertas citadas para isso (nenhuma testada por quem montou esta skil
 | Dedos atravessam a arma | Arma posta depois, sem prender | Arma como filha do osso da mão, punho fechado em volta |
 | Cotovelo ou punho torcido ao segurar o guidão | Mão presa por rotação de arco mais curto | Prender com orientação completa: direção e eixo da dobradiça |
 | Capa ou cabelo duro | Sem ossos próprios de tecido | Cadeia de ossos com mola |
+| Parte macia afunda e some ao ser apertada, sem escapar para os lados | Deformação que não devolve o volume | Correção de volume na simulação, validada antes numa esfera maciça entre placas |

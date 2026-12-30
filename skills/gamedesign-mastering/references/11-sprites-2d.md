@@ -64,6 +64,25 @@ Pedir "um café isométrico" num prompt só dá quatro problemas: pixels borrado
 
 A ideia serve também ao 3D: geometria e escala vêm de código, e o modelo de imagem só pinta por cima.
 
+## Pixel art em 3D sem piscar
+
+Relato do Nagi, que reuniu 14 ferramentas abertas para pixel art com volume e rodou algumas (não testado aqui; números do relato). O defeito típico de uma cena 3D desenhada em baixa resolução é a borda e a sombra piscarem quando a câmera anda. A correção que ele mediu numa das ferramentas para Godot: alinhar a câmera à grade, andando um pixel de cada vez. Numa cena parada com a câmera indo para o lado, os pixels que piscavam caíram de 5,9% para 0,45%. Vale só para câmera sem perspectiva, e girar a câmera pede novo alinhamento.
+
+Como julgar: nunca pela imagem parada. Mova a câmera de lado e olhe bordas e sombras.
+
+Por onde começar, segundo o relato:
+
+| Quero | Rota | Limite relatado |
+|---|---|---|
+| Ver se o estilo combina com um modelo 3D que já tenho | ink-studio, que converte um modelo em pixel art com volume | A cor da textura some; fica só a cor do material |
+| A tela inteira em pixel art no Godot | godot-3d-pixel-art (câmera na grade) e um shader de contorno de um pixel | Só câmera ortográfica |
+| A tela inteira em pixel art no Unity | unity-isometric-pixel-pipeline ou PixelPipeline | O primeiro não combina com material realista; o segundo não é para celular |
+| Quadros 2D a partir de um modelo 3D animado | GodotPixelRenderer | A luz fica fixa no momento da exportação |
+| Quadros 2D em oito direções sem ter modelo | spritekiln, que descreve ossos e formas num arquivo de configuração | Não lê modelo 3D pronto |
+| Arrumar pixel art torta gerada por IA | spritefusion-pixel-snapper, que acerta a grade e reduz as cores | Só 2D |
+
+Ele avisa que o código é aberto, mas os assets de exemplo têm direitos próprios: não os ponha no seu jogo. Os endereços estão na fonte; leia cada repositório e a licença antes de instalar. Fonte: https://x.com/nagi_aiwatch/status/2138179147407257761
+
 ## Outras rotas
 
 - **Sprites desenhados pelo agente:** partes do corpo criadas em separado e animadas com rig, sem modelo de imagem. Relato promocional; teste antes de confiar.
@@ -80,5 +99,6 @@ A ideia serve também ao 3D: geometria e escala vêm de código, e o modelo de i
 | Cores piscam entre quadros | Paleta por quadro | Paleta compartilhada entre quadros |
 | Loop parece preso | Fim parecido demais com o começo | Cortar os últimos quadros |
 | Halo verde ou grão na borda | Chroma em sprite com efeitos | Alfa combinado (segmentação e luminância) |
+| Borda e sombra piscam quando a câmera anda numa cena 3D em pixel art | Câmera fora da grade de pixels | Câmera ortográfica alinhada à grade, um pixel por vez |
 | Paredes tortas na cena isométrica | Estrutura deixada para o modelo de imagem | Caixa cinza ortográfica como base |
 | Chão borra ao trocar um móvel | Reenvio da imagem inteira | Placa limpa e camadas por móvel |

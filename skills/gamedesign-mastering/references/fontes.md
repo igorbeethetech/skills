@@ -1,6 +1,6 @@
 # Fontes
 
-Estudo feito em 27 e 28 de dezembro de 2026. Para cada fonte, a forma de leitura: texto completo, legenda automática do vídeo, quadros pausados, ou só o trecho devolvido pela busca. Vídeos sem legenda não foram assistidos como vídeo.
+Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30 de dezembro. Para cada fonte, a forma de leitura: texto completo, legenda automática do vídeo, quadros pausados, ou só o trecho devolvido pela busca. Vídeos sem legenda não foram assistidos como vídeo.
 
 ## Posts e artigos do X lidos por inteiro
 
@@ -46,6 +46,11 @@ Estudo feito em 27 e 28 de dezembro de 2026. Para cada fonte, a forma de leitura
 | Danny Limanseta | Um modelo para cada tarefa de jogo (texto e respostas) | https://x.com/DannyLimanseta/status/2137599143615041855 |
 | Nagi | 20 repositórios para a base de um jogo 3D com agente (texto completo; vídeo sem fala, não visto) | https://x.com/nagi_aiwatch/status/2137404009921319067 |
 | Nagi | Mapa de 32 projetos abertos por tarefa travada, com licenças e um teste de retopologia (artigo completo, lido em japonês) | https://x.com/nagi_aiwatch/status/2134587321706274983 |
+| condz | O agente joga e testa o jogo: teste de três partes, rodadas com teto, botão de bug (artigo completo; radar de 30/12/2026) | https://x.com/condzxyz/status/2137935683939451383 |
+| Nagi, sobre vídeo de FoundDogsMind | Peso do golpe pela reação do alvo, sem mexer na animação do ataque (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138255292215562636 |
+| Nagi, sobre vídeo de Caligo Tempestas | Peso do disparo pelo custo de quem atira, em cinco peças (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138150999043026946 |
+| Nagi, sobre vídeo de Halite | Parte macia que amassa guardando o volume, com teste em esfera (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138225879490912367 |
+| Nagi | 14 ferramentas abertas de pixel art em 3D e câmera alinhada à grade (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138179147407257761 |
 
 ## Páginas da web lidas por inteiro
 
@@ -80,3 +85,5 @@ Estudo feito em 27 e 28 de dezembro de 2026. Para cada fonte, a forma de leitura
 - UI e HUD, mixagem de áudio, ferramentas de cutscene por engine.
 - barney (@Southclaws): esculpir em alta, retopologia com laços de aresta pensando no rig, e só então pesos. Lido em 28/12/2026 e deixado de fora pelo limite de cinco técnicas por execução: https://x.com/Southclaws/status/2137628757951209720
 - Cayden: artigo em inglês "How I Built a Pixel Game in 10 Days", com o repositório nb3-pixel-craft. Só o começo foi lido: https://x.com/Cayden970207/status/2137563798101970977
+- After The Wind: cutscene de anime no motor com Gaussian splats animados e um codec sem perdas (WindSplat) que levou 94 segundos de 2,15 GB para 446 MB. Lido em 30/12/2026 e deixado de fora pelo limite de cinco técnicas: https://x.com/afterthewinddev/status/2137957098772115602
+- Nagi: 16 jogos de navegador abertos, cada um com a constante que muda a sensação (gravidade de 1,62 para 9,81 leva o tempo no ar de 2,62 s para 0,51 s). Lido em 30/12/2026 e deixado de fora pelo limite de cinco técnicas: https://x.com/nagi_aiwatch/status/2138070064444084716

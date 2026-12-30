@@ -14,6 +14,7 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 4 | Prop por código com lista de números | Vão zero entre peças e medidas iguais à lista | A testar |
 | 34 | Personagem gerado: remalha e bake do gerador contra decimação e bake no Blender, com o equipamento já nas referências | No orçamento de triângulos, o rosto e o detalhe de superfície ficam iguais ou melhores lado a lado na câmera do jogo, sem editar a malha | A testar |
 | 35 | Prop por código com peças que giram: origem no eixo e varredura de folga em passos de 5 graus | Zero sobreposições fora da zona do eixo numa volta inteira de cada peça móvel | A testar |
+| 46 | Esfera maciça apertada entre duas placas até metade da altura, com e sem correção de volume | Durante o aperto o volume fica em 90% ou mais e a largura é claramente maior que na versão sem correção, sem atravessar a placa; dois segundos depois de solta, a altura volta a 95% a 105% | A testar |
 
 ## Animação
 
@@ -37,6 +38,8 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 12 | Hierarquia de VFX | Em tons de cinza, o pico de brilho está no impacto | A testar |
 | 13 | Timing em três estágios, pico no primeiro quarto | Golpe lê melhor que com curva linear, em teste com jogador | A testar |
 | 14 | Camadas de game feel, uma por vez | Cada camada melhora a leitura do golpe | A testar |
+| 44 | Reação do alvo primeiro (pisca em branco, recuo, som, pausa de impacto), sem tocar na animação do ataque | Quem assiste diz que o golpe acertou tanto no vídeo sem som quanto só pelo som; num golpe em vários inimigos, todos continuam visíveis | A testar |
+| 45 | Peso do disparo pelo custo de quem atira: recuo no corpo, três posturas, luz do disparo, contato separado, recuperação | Com chama e fumaça escondidas e sem som, dá para dizer a direção do tiro e distinguir as três posturas lado a lado; a taxa de quadros não cai | A testar |
 
 ## Render e cena
 
@@ -59,6 +62,7 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 23 | Caixa cinza ortográfica como base de cena pintada | Paredes e escala não entortam | A testar |
 | 24 | Alfa combinado em sprite com efeitos | Sem halo nem grão sob luz dinâmica | A testar |
 | 37 | Pivô na linha das solas em poses de alturas diferentes (em pé e agachado) | A linha mais baixa de pixels opacos fica na mesma altura da tela nas duas poses | A testar |
+| 47 | Cena 3D em pixel art com a câmera ortográfica alinhada à grade, contra a mesma cena sem alinhar | Numa gravação com a câmera andando de lado sobre a cena parada, a fração de pixels que piscam cai pelo menos pela metade e bordas e sombras não tremem a olho | A testar |
 
 ## Processo, câmera, cutscene e áudio
 
@@ -76,7 +80,8 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 41 | Playwright dirigindo a versão de navegador do jogo | Um roteiro de dois minutos roda sozinho, com capturas e sem erro no console | A testar |
 | 42 | Rig por IA aberto (UniRig) contra o rig automático pago, no mesmo personagem | Aresta mais esticada no teste de poses igual ou menor, com custo menor | A testar |
 | 43 | Ossos e clipes prontos pelo navegador (Mesh2Motion) como primeira animação de um personagem novo | Passa nas métricas de animação (pé, loop, salto de osso) sem edição manual | A testar |
+| 48 | Teste de três partes (estado antes, comando, estado depois, reinício) rodado pelo agente em três tamanhos de tela, mais um botão de bug | O teste falha quando o bug é posto de volta de propósito; nenhum botão cobre o personagem nem há texto cortado nas três telas; um relato com uma ordem embutida não muda o que o agente faz | A testar |
 
 ## Ordem sugerida
 
-Modelo e rig (1 a 4, 34 e 35), animação (5 a 10 e 31 a 33), render (15 a 19 e 36), VFX e game feel (11 a 14), e o restante conforme o jogo pedir.
+Modelo e rig (1 a 4, 34, 35 e 46), animação (5 a 10 e 31 a 33), render (15 a 19 e 36), VFX e game feel (11 a 14, 44 e 45), e o restante conforme o jogo pedir.
