@@ -50,6 +50,8 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 59 | Antecipação do inimigo de 0,3 a 0,8 s, maior nos golpes fortes, com golpe do jogador abaixo de 0,1 s | Jogador novo desvia do golpe forte até a segunda tentativa e não acha o próprio ataque lento | A testar |
 | 60 | Som de golpe em três camadas, com a música cedendo no golpe grande | Em teste cego o golpe em camadas é apontado como mais pesado, e a música volta sem tranco | A testar |
 | 61 | Botões que reagem (0,92 ao apertar, 1,05 ao soltar, 0,15 s) sem bloquear o comando | Nenhum clique rápido é perdido, e quem usa descreve o menu como mais responsivo | A testar |
+| 62 | Respingo de passada com quadros reaproveitados do efeito de ataque, preso ao contato do pé, com onda em parábola de 200 ms e 8 gotas | Pausando em cada contato, o respingo nasce nesse quadro e sob o pé certo; com a corrida 50% mais rápida ele continua casado com a passada; nenhum resto de respingo fica na tela 0,5 s depois do contato | A testar |
+| 65 | Teto de dois ou três atacantes ao mesmo tempo, separado do número de inimigos na tela, com tarefa para quem espera | Em um minuto de gravação com 20 ou mais inimigos, nenhum quadro tem mais atacantes que o teto; nenhum inimigo perto do jogador fica mais de 2 s em pose neutra; quem joga diz que se sentiu cercado, e não numa fila; o número de inimigos visíveis é o mesmo antes e depois de otimizar | A testar |
 
 ## Render e cena
 
@@ -62,6 +64,8 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 19 | Encaixe por raycast depois da decoração | Nenhum item fica acima da superfície | A testar |
 | 36 | GLB de navegador com texturas KTX2 (ETC1S na cor, UASTC no normal map) e geometria comprimida por último | Memória de textura na GPU cai pelo menos pela metade, medida na engine, sem diferença visível lado a lado nem blocos no normal map | A testar |
 | 56 | Campo de grama 2D por instâncias, com quatro números por lâmina (amplitude, velocidade, variante, cor), e nuvem sombreada pela inclinação do ruído | 6.000 lâminas com balanço a 60 fps na máquina alvo, sem cor fora da paleta; a face clara da nuvem acompanha a direção do sol quando ela muda | A testar |
+| 63 | Cenário montado só com assets escaneados em qualidade média, em quatro capturas da mesma câmera fixa (caixa, paredes, chão com emenda, vegetação) | Na última captura não aparece caixa cinza, verso oco nem rocha flutuando; a cena inteira fica dentro do orçamento de triângulos do projeto; trocar pela qualidade alta só o asset do primeiro plano não derruba a taxa de quadros | A testar |
+| 64 | Render de um prop em etapas com a câmera travada: prova do cinza antes dos materiais, números de partida de material e uma luz por vez, contra o mesmo prop num pedido só | Num lado a lado às cegas da mesma câmera, a pessoa escolhe a versão em etapas; a captura em cinza já lê a forma; cada etapa tem a sua captura e nenhuma rodada mudou duas coisas | A testar |
 
 ## 2D
 
@@ -75,6 +79,7 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 37 | Pivô na linha das solas em poses de alturas diferentes (em pé e agachado) | A linha mais baixa de pixels opacos fica na mesma altura da tela nas duas poses | A testar |
 | 47 | Cena 3D em pixel art com a câmera ortográfica alinhada à grade, contra a mesma cena sem alinhar | Numa gravação com a câmera andando de lado sobre a cena parada, a fração de pixels que piscam cai pelo menos pela metade e bordas e sombras não tremem a olho | A testar |
 | 55 | Folha de sprites a partir de uma pose, com rig 2D em passos de pixel inteiro e modelos de movimento compartilhados | Em todos os quadros: mesma linha dos pés nas poses apoiadas, zero cor fora da paleta, zero pixel semitransparente, nada encosta na borda; um segundo personagem usa os mesmos modelos com o mesmo tempo de ataque | A testar |
+| 66 | Skill aberta de pixel art (Wet Pixels) num personagem de quatro direções, contra o fluxo atual do guia 11 | A skill foi lida antes de instalar; as conferências do guia 11 (linha dos pés, zero cor fora da paleta, zero pixel semitransparente, contorno estável entre quadros) passam sem correção manual, em menos rodadas que o fluxo atual | A testar |
 
 ## Processo, câmera, cutscene e áudio
 
@@ -97,4 +102,4 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 
 ## Ordem sugerida
 
-Modelo e rig (1 a 4, 34, 35, 46, 53 e 54), animação (5 a 10 e 31 a 33), render (15 a 19, 36 e 56), VFX e game feel (11 a 14, 44, 45, 49, 50, 52 e 57 a 61), e o restante conforme o jogo pedir.
+Modelo e rig (1 a 4, 34, 35, 46, 53 e 54), animação (5 a 10 e 31 a 33), render (15 a 19, 36, 56, 63 e 64), VFX e game feel (11 a 14, 44, 45, 49, 50, 52, 57 a 62 e 65), e o restante conforme o jogo pedir.

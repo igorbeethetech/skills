@@ -1,6 +1,6 @@
 # Game feel
 
-Feedback de acerto melhora o jogo mesmo quando o jogador não percebe por quê. Tem dose: em excesso cansa e dá dor de cabeça. Fontes: André Cardoso (vídeo lido quadro a quadro), respostas do thread, Daniel Holden, Kevin Ngo, Nagi, condz, Artun.
+Feedback de acerto melhora o jogo mesmo quando o jogador não percebe por quê. Tem dose: em excesso cansa e dá dor de cabeça. Fontes: André Cardoso (vídeo lido quadro a quadro), respostas do thread, Daniel Holden, Kevin Ngo, Nagi, condz, Artun, Harukjan.
 
 ## Camadas, uma por vez
 
@@ -91,6 +91,19 @@ O Artun (@boilerplatedev) publicou doze cartões de game feel, cada um com como 
 
 Cada cartão traz um prompt pronto para colar num agente. Não estão copiados aqui; escreva o seu a partir do brief do projeto. Fonte: https://x.com/boilerplatedev/status/2138417351036985623
 
+## Quantos aparecem e quantos atacam
+
+Relato de Harukjan, lido no pedido que ele publicou e no resumo do Nagi (não testado aqui; o jogo ainda não tem versão jogável pública). Ele montou em Unreal, em etapas com um agente, um campo de batalha com perto de 2.000 soldados contra um personagem só, e juntou as etapas num pedido único de cerca de 22.700 caracteres. O que serve para qualquer combate com muitos inimigos, inclusive com poucas dezenas, segundo o Nagi:
+
+- **Dois números separados.** Quantos inimigos aparecem na tela é uma decisão; quantos podem golpear ao mesmo tempo é outra. No pedido dele, só dois ou três atacam por vez.
+- **Quem espera tem trabalho.** Os outros ficam em guarda, andam de lado, fecham os vãos da fila e empurram por trás. Inimigo parado esperando a vez denuncia a fila.
+- **O orçamento não se paga escondendo gente.** O pedido proíbe diminuir o exército visível para chegar a 60 fps. A economia vem de outro lugar: taxa de atualização mais baixa nos corpos distantes, trabalho compartilhado entre unidades e efeitos reaproveitados.
+- **Um evento de contato só para movimento, som e efeito.** O mesmo contato do pé com o chão dispara os três, com resposta diferente por tipo de piso: torrão na lama, gotas e ondas na água, quase nada na pedra. É a mesma ideia do efeito preso à passada em `05-vfx.md`.
+
+Como conferir: grave um minuto de combate e conte, quadro a quadro, quantos inimigos estão em animação de ataque; o número nunca passa do teto. Procure inimigo perto do jogador em pose neutra por mais de 2 segundos (limiar meu, de partida). Compare o número de inimigos visíveis antes e depois de otimizar: tem que ser o mesmo.
+
+A fonte traz o pedido inteiro, escrito para um agente. Ele não está copiado aqui; leia na fonte e escreva o seu a partir do brief do projeto. Experimento 65. Fontes: https://x.com/Haruk9an/status/2138355644147151158 e https://x.com/nagi_aiwatch/status/2138612310260249012
+
 ## Dose
 
 - **Gradue pela importância.** Pausa de impacto forte ao acertar a fraqueza do inimigo e quase nula contra resistência: o jogador sente a diferença sem ler número.
@@ -140,6 +153,7 @@ A fonte traz cinco prompts prontos para colar num agente. Não estão copiados a
 - O tremor está na câmera, e não no personagem?
 - A pausa de impacto termina mesmo com o jogo pausado, e dois golpes seguidos não cortam a pausa um do outro?
 - Crítico, golpe comum e passo ficam em tamanhos claramente diferentes?
+- Com muitos inimigos, só dois ou três atacam por vez e os outros se mexem com propósito?
 - O comando apertado durante a pausa de impacto sai no primeiro quadro livre?
 - Numa luta com muitos acertos, os números de dano deixam o inimigo visível?
 - Algum botão ou efeito de interface atrasa um clique rápido?

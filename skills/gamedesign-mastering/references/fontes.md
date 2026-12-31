@@ -1,6 +1,6 @@
 # Fontes
 
-Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30 de dezembro. Para cada fonte, a forma de leitura: texto completo, legenda automática do vídeo, quadros pausados, ou só o trecho devolvido pela busca. Vídeos sem legenda não foram assistidos como vídeo.
+Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30 e 31 de dezembro. Para cada fonte, a forma de leitura: texto completo, legenda automática do vídeo, quadros pausados, ou só o trecho devolvido pela busca. Vídeos sem legenda não foram assistidos como vídeo.
 
 ## Posts e artigos do X lidos por inteiro
 
@@ -58,6 +58,12 @@ Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30
 | Captain Swish | Refino de modelo gerado em rodadas, com revisor separado, nota alvo e teto (texto completo; imagem de antes e depois não analisada) | https://x.com/_captainswish/status/2138328885414531140 |
 | CuteGuy, sobre o Dotomata de zeikar | Folha de sprites a partir de uma pose, com rig 2D em pixel inteiro e conferências (texto completo; repositório não lido) | https://x.com/cutetoxicguy/status/2138273910810636387 |
 | Yolwoocle | Cena 2D no Godot: água, nuvem sombreada pela inclinação do ruído, grama por instâncias (fio completo; vídeos sem fala, não vistos) | https://x.com/yolwoocle_/status/2138297802589425877 |
+| Mike Yan | Respingo de passada com 6 quadros do efeito de ataque, onda em parábola de 200 ms e 8 gotas (texto completo; vídeo não assistido; radar de 31/12/2026) | https://x.com/mikewty/status/2138625867571962048 |
+| Nagi | Cenário com assets escaneados em qualidade média, três armadilhas e quatro capturas (texto completo, lido na tradução automática do X para o português; vídeos não assistidos; a gratuidade do Megascans não foi conferida) | https://x.com/nagi_aiwatch/status/2138497011167191286 |
+| Andrew (@bndrw88) | Render em etapas com o Bob: câmera travada, prova do cinza, números de material, uma luz por vez (artigo completo; as partes de física e de movimento ficaram de fora) | https://x.com/bndrw88/status/2138279063932301318 |
+| Harukjan | Pedido completo do BLOOD KING: teto de atacantes, tarefa de quem espera, exército visível intocado, evento de contato único (lidos o começo e as seções do exército e da física, cerca de metade do texto) | https://x.com/Haruk9an/status/2138355644147151158 |
+| Nagi, sobre o BLOOD KING | Resumo do pedido do Harukjan e a leitura de que vale para poucas dezenas de inimigos (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138612310260249012 |
+| 华林AI (@hualin_ai) | Wet Pixels, skill aberta de pixel art (texto completo, lido em chinês; repositório não lido; outros quatro posts com o mesmo texto vistos só na lista da busca) | https://x.com/hualin_ai/status/2138576124053512196 |
 
 ## Páginas da web lidas por inteiro
 
@@ -96,3 +102,9 @@ Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30
 - Nagi: 16 jogos de navegador abertos, cada um com a constante que muda a sensação (gravidade de 1,62 para 9,81 leva o tempo no ar de 2,62 s para 0,51 s). Lido em 30/12/2026 e deixado de fora pelo limite de cinco técnicas: https://x.com/nagi_aiwatch/status/2138070064444084716
 - rewind: curta em Blender com uma cena por plano, lista de planos escrita antes, e a mesma montanha e o mesmo sol nos dois planos espelhados. Lido em 30/12/2026 e deixado de fora pelo limite de cinco técnicas: https://x.com/rewind02/status/2138316215042851205
 - Rion Wu: artigo de 29/12/2026 sobre um jogo 3D de navegador em seis capítulos feito em 17 dias (83 modelos, rig, VFX de chefe, mais de 400 testes por agente). Não lido; citado por Maren em https://x.com/maren_arc/status/2138342571109712385
+- SINoumenon: Neko Animator, editor aberto de animação 3D que dá ao agente as poses e a linha do tempo por MCP, com o agente conferindo pé deslizando e emenda de loop, e exportação em GLB, FBX ou VRM. Lido em 31/12/2026 e deixado de fora pelo limite de cinco técnicas: https://x.com/SINoumenon/status/2138426477729431940
+- Hakimi Eiqbal: piano animado no Blender em que a mesma tabela de tempos das 1.422 notas toca a música e move as teclas. Lido em 31/12/2026 e deixado de fora pelo limite de cinco técnicas: https://x.com/hakimieiqbal/status/2138608327319847348
+- Stefan 3D AI: vídeo longo com o antes e depois de 25 termos de jogo num plataforma 3D. Só o resumo do Nagi foi lido: https://x.com/Stefan_3D_AI/status/2138290734491177217
+- Kevin Ngo: skill "undoodle", com a lista do que o Claude mais desenha quando pedem um rabisco, para o agente evitar. Não lido: https://x.com/kevin_t_ngo/status/2138621283206394140
+- condz: artigo de 31/12/2026 sobre publicar o primeiro jogo no itch.io e na Steam. Não lido; fica fora dos temas de ofício, mas pode interessar à game-dev-studio: https://x.com/condzxyz/status/2138660965289697571
+- Kaizen: artigo de 31/12/2026 sobre levar um desenho a personagem 3D detalhado. Não lido: https://x.com/kaizenbuild/status/2138637074475471218
