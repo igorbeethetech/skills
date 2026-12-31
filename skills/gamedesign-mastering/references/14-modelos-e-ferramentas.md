@@ -59,8 +59,15 @@ Para aprender desmontando, ele indica os projetos de demonstração oficiais do 
 | Tripo H3.5 multivista, pela fal | Personagem 3D a partir de quatro vistas | US$ 0,40 por geração; remalha com bake a cerca de US$ 0,01 | 28/12/2026 | https://x.com/WhateverFruitSt/status/2137543754718331391 |
 | Rig do Meshy, pela fal | Rig automático em esqueleto padrão com ossos de dedo | US$ 0,20 por personagem | 28/12/2026 | https://x.com/WhateverFruitSt/status/2137543754718331391 |
 | glTF Transform | Comprimir texturas (KTX2) e geometria de GLB para navegador | Aberta, sem custo relatado | 28/12/2026 | https://x.com/WhateverFruitSt/status/2137543754718331391 |
+| Wet Pixels, de DeadInternetStudios | Skill aberta de pixel art para agente: desenha o personagem, exporta a folha de sprites com os dados de quadro e confere paleta, pé deslizando, tremor de animação e contorno piscando | Aberta, sem custo relatado; um dos posts cita licença MIT | 31/12/2026 | https://x.com/hualin_ai/status/2138576124053512196 |
 
-O uso de cada uma está nos guias `02-modelos-3d.md` e `10-texturas.md`.
+O uso das três primeiras está nos guias `02-modelos-3d.md` e `10-texturas.md`.
+
+### Skill aberta de pixel art (Wet Pixels)
+
+Relato de vários posts de 30 e 31 de dezembro de 2026, quase todos em chinês e com o mesmo texto de base, o que tem cara de divulgação combinada (não testado; o repositório não foi lido). O que dizem: é uma skill para Claude Code e Codex que desenha personagens em pixel art e exporta a folha de sprites com os dados de cada quadro, e essa parte só depende de Python com a biblioteca Pillow. Ela mira os defeitos antigos do pixel art gerado: paleta que não bate entre quadros, pé que desliza na caminhada, animação que treme, contorno que pisca e chuva que atravessa o telhado. Ligada ao Godot, promete luz 3D em tempo real, clima e ciclo de dia e noite sobre a cena 2D. Os posts falam de 1.900 a 2.800 estrelas no primeiro dia; o número não foi conferido e não diz nada sobre a qualidade.
+
+Como usar sem acreditar de graça: os defeitos que ela promete conferir são os mesmos que o guia `11-sprites-2d.md` já mede. Rode a skill num personagem só e passe o resultado pelas conferências do guia 11. Antes disso, leia a skill inteira: ela é instrução que o agente segue dentro do seu projeto. O comando de uso e o de instalação estão nos posts e no repositório, e não foram copiados aqui. Experimento 66. Fonte: https://x.com/hualin_ai/status/2138576124053512196
 
 ### Pacote aberto de skills de jogo
 
