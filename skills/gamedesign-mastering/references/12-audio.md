@@ -1,6 +1,6 @@
 # Áudio
 
-Nos fluxos estudados, o áudio é uma etapa barata e tardia, com uma ferramenta por função. Este é o guia mais raso da skill: faltam fontes boas sobre mixagem, prioridade entre sons e áudio reativo. Fontes: rewind, Kevin Ngo, condz.
+Nos fluxos estudados, o áudio é uma etapa barata e tardia, com uma ferramenta por função. Este é o guia mais raso da skill: faltam fontes boas sobre mixagem, prioridade entre sons e áudio reativo. Fontes: rewind, Kevin Ngo, condz, Artun.
 
 ## Uma ferramenta por função
 
@@ -31,6 +31,17 @@ Do mesmo artigo do condz sobre game feel, que resume uma skill aberta de áudio 
 - **Jogo de navegador.** Teste o primeiro som depois de um clique e depois de trocar de aba. São os dois momentos em que o áudio costuma sumir.
 
 Fonte: https://x.com/condzxyz/status/2138294800382136345
+
+## Som em camadas
+
+Dos cartões de game feel do Artun (não testado aqui):
+
+- **Três camadas tocadas juntas.** Um estalo agudo, que marca o primeiro quadro; um corpo, que diz o que é o som; e um grave, que diz o quanto pesa. Vale para golpes e explosões.
+- **Tom sorteado.** Cerca de 5% de variação no tom a cada vez.
+- **Música cede no golpe grande.** Baixe a trilha por um instante e devolva.
+- **Erro comum.** Uma gravação só para tudo: o centésimo golpe soa igual ao primeiro.
+
+Fonte: https://x.com/boilerplatedev/status/2138417351036985623
 
 ## O que ainda falta estudar
 

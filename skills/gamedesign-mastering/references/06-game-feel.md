@@ -1,6 +1,6 @@
 # Game feel
 
-Feedback de acerto melhora o jogo mesmo quando o jogador não percebe por quê. Tem dose: em excesso cansa e dá dor de cabeça. Fontes: André Cardoso (vídeo lido quadro a quadro), respostas do thread, Daniel Holden, Kevin Ngo, Nagi, condz.
+Feedback de acerto melhora o jogo mesmo quando o jogador não percebe por quê. Tem dose: em excesso cansa e dá dor de cabeça. Fontes: André Cardoso (vídeo lido quadro a quadro), respostas do thread, Daniel Holden, Kevin Ngo, Nagi, condz, Artun.
 
 ## Camadas, uma por vez
 
@@ -66,6 +66,31 @@ Tarefa de bom tamanho para um dia de agente: um efeito só visual, que não muda
 
 O pacote de onde vêm esses números está em `14-modelos-e-ferramentas.md`. Fonte: https://x.com/condzxyz/status/2138294800382136345
 
+## Doze truques, com ponto de partida e erro comum
+
+O Artun (@boilerplatedev) publicou doze cartões de game feel, cada um com como montar, um número de partida e o erro mais comum (lidos os doze cartões; não testado aqui). A maior parte confirma o que este guia já diz. O que acrescenta está na tabela, agrupado pelo que cada truque mexe. Os tempos da pausa de impacto batem com a tabela de tamanhos acima: 3 a 6 quadros a 60 por segundo dão de 0,05 a 0,10 s.
+
+| Truque | Ponto de partida | Erro comum |
+|---|---|---|
+| **Tempo** | | |
+| Pausa de impacto | Congelar quem bate e quem apanha por 3 a 6 quadros, conforme o dano. Os comandos continuam sendo lidos durante a pausa | Pausar em todo evento pequeno |
+| Antecipação | Golpe do inimigo com preparação de 0,3 a 0,8 s, pose ou clarão nítido, mais longa nos golpes fortes. Golpe do jogador com menos de 0,1 s de preparação | Preparação longa nos golpes do jogador: o controle parece lento |
+| Coyote time | Pulo aceito por cerca de 0,1 s depois da borda. A tolerância acaba no pulo ou no pouso, e não aparece na tela | Janela longa demais: parece flutuar |
+| Buffer de comando | Guardar o último comando por 0,10 a 0,15 s, executar no primeiro quadro livre e limpar depois de usar | Guardar por tempo demais: o comando velho dispara depois que o jogador mudou de ideia |
+| **Forma e força** | | |
+| Esticar e amassar | Esticar na direção do movimento, amassar por alguns quadros no pouso, largura vezes altura constante | Aplicar em parede e interface; só no que se move |
+| Recuo do alvo | Direção vinda de quem bateu, força proporcional ao dano, e sempre depois da pausa: congela, depois lança | Jogar o jogador de um lado para o outro até ele perder o controle |
+| Partículas de impacto | 8 a 15 partículas pequenas no ponto de contato (não no centro do inimigo), saindo na direção do golpe e sumindo em até 0,4 s | Partículas que escondem o inimigo: o efeito emoldura a ação, não cobre |
+| **Tela e interface** | | |
+| Tremor de câmera | Força e duração como parâmetros; forte por poucos quadros e encerrado em até meio segundo | Tremer o tempo todo |
+| Câmera suave | Aproximar do alvo aos poucos, olhar à frente e ter zona morta (detalhes em `07-camera.md`) | Suavizar tanto que o jogador sai da tela |
+| Números de dano | Surgem, sobem e somem em 0,6 s. Crítico maior, de outra cor e com um tremor curto. Acertos no mesmo alvo em até 0,2 s viram um número só | Cobrir a tela de números até ninguém ver a luta |
+| Botões que reagem | Escala 0,92 ao apertar, 1,05 ao soltar e volta a 1 em 0,15 s, com um clique curto | Animação que atrasa o jogador: a resposta nunca bloqueia o comando |
+| **Som** | | |
+| Som em camadas | Três camadas juntas: estalo, corpo e grave (detalhes em `12-audio.md`) | Uma gravação só para tudo |
+
+Cada cartão traz um prompt pronto para colar num agente. Não estão copiados aqui; escreva o seu a partir do brief do projeto. Fonte: https://x.com/boilerplatedev/status/2138417351036985623
+
 ## Dose
 
 - **Gradue pela importância.** Pausa de impacto forte ao acertar a fraqueza do inimigo e quase nula contra resistência: o jogador sente a diferença sem ler número.
@@ -115,3 +140,6 @@ A fonte traz cinco prompts prontos para colar num agente. Não estão copiados a
 - O tremor está na câmera, e não no personagem?
 - A pausa de impacto termina mesmo com o jogo pausado, e dois golpes seguidos não cortam a pausa um do outro?
 - Crítico, golpe comum e passo ficam em tamanhos claramente diferentes?
+- O comando apertado durante a pausa de impacto sai no primeiro quadro livre?
+- Numa luta com muitos acertos, os números de dano deixam o inimigo visível?
+- Algum botão ou efeito de interface atrasa um clique rápido?
