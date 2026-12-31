@@ -9,6 +9,7 @@ Quatro frentes:
 - **Lookahead:** mostrar mais do lado para onde o jogador vai.
 - **Zona morta:** uma janela em que o jogador se move sem a câmera mexer.
 - **Amortecimento:** a câmera chega ao alvo suavemente (prefira mola a interpolação linear).
+- **Limite do amortecimento:** se a câmera suaviza tanto que o jogador chega à borda ou sai da tela, está lenta demais (erro apontado nos cartões do Artun, em `06-game-feel.md`).
 - **Enquadramento:** onde o jogador fica na tela e o que mais precisa aparecer.
 
 ## Top-down e isométrico

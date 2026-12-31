@@ -45,6 +45,11 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 | 49 | Três tamanhos de evento com as faixas de partida (tremor, pausa, partículas) | Quem joga aponta o crítico como maior que o golpe comum, e ninguém reclama de cansaço em cinco minutos seguidos | A testar |
 | 50 | Pausa de impacto com relógio próprio: dois golpes seguidos e pausa do jogo no meio | Toda pausa termina, nenhuma passa de 0,15 s e a segunda não é cortada pela primeira | A testar |
 | 52 | Efeito tirado de vídeo gerado: quadros isolados numa folha transparente e tempo ajustado na engine | Sobre fundo claro e sobre fundo escuro não sobra fundo nem personagem na folha; antecipação, impacto e dissipação mudam de duração na engine sem gerar vídeo novo; o quadro pausado no impacto lê sozinho | A testar |
+| 57 | Pausa de impacto que não para a leitura dos comandos | O comando apertado durante a pausa sai no primeiro quadro livre em vinte de vinte tentativas | A testar |
+| 58 | Números de dano com fusão de acertos em 0,2 s e crítico destacado | Numa luta com muitos acertos o inimigo continua visível, e o crítico é reconhecido sem ler o valor | A testar |
+| 59 | Antecipação do inimigo de 0,3 a 0,8 s, maior nos golpes fortes, com golpe do jogador abaixo de 0,1 s | Jogador novo desvia do golpe forte até a segunda tentativa e não acha o próprio ataque lento | A testar |
+| 60 | Som de golpe em três camadas, com a música cedendo no golpe grande | Em teste cego o golpe em camadas é apontado como mais pesado, e a música volta sem tranco | A testar |
+| 61 | Botões que reagem (0,92 ao apertar, 1,05 ao soltar, 0,15 s) sem bloquear o comando | Nenhum clique rápido é perdido, e quem usa descreve o menu como mais responsivo | A testar |
 
 ## Render e cena
 
@@ -92,4 +97,4 @@ Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A
 
 ## Ordem sugerida
 
-Modelo e rig (1 a 4, 34, 35, 46, 53 e 54), animação (5 a 10 e 31 a 33), render (15 a 19, 36 e 56), VFX e game feel (11 a 14, 44, 45, 49, 50 e 52), e o restante conforme o jogo pedir.
+Modelo e rig (1 a 4, 34, 35, 46, 53 e 54), animação (5 a 10 e 31 a 33), render (15 a 19, 36 e 56), VFX e game feel (11 a 14, 44, 45, 49, 50, 52 e 57 a 61), e o restante conforme o jogo pedir.

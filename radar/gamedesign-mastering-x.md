@@ -10,7 +10,7 @@ Animação de personagem, modelagem 3D, rig, VFX, câmera, cutscenes, luz e rend
 
 1. Itens salvos do Igor no X (https://x.com/i/bookmarks).
 2. Linha do tempo "Seguindo".
-3. Contas: @condzxyz, @0xKense1, @kevin_t_ngo, @rewind02, @LayrKits, @RevStudioGames, @FumiShingai, @Cayden970207, @chongdashu, @mikewty, @hakimieiqbal, @startracker, @rikard_io, @geodraws_art, @afterthewinddev, @andre_mc, @asynkimo, @yolwoocle_, @nagi_aiwatch, @WhateverFruitSt, @DannyLimanseta.
+3. Contas: @condzxyz, @0xKense1, @kevin_t_ngo, @rewind02, @LayrKits, @RevStudioGames, @FumiShingai, @Cayden970207, @chongdashu, @mikewty, @hakimieiqbal, @startracker, @rikard_io, @geodraws_art, @afterthewinddev, @andre_mc, @asynkimo, @yolwoocle_, @nagi_aiwatch, @WhateverFruitSt, @DannyLimanseta, @boilerplatedev, @gognaa.
 4. Buscas, na aba "Mais recentes": `claude code game animation`, `AI 3D rigging game`, `AI game dev workflow`, `godot webgpu`, `gamedev VFX breakdown`, `AI sprite sheet`, `tripo OR meshy OR hunyuan3d game`, `jogo com IA animação`.
 
 ## O que entra na skill
@@ -19,6 +19,7 @@ Só técnica concreta, com passo que dá para repetir e critério para saber se 
 
 ## Última execução
 
+- 2026-12-31 (à mão, a pedido do Igor): os doze cartões de game feel do Artun entraram nos guias 06, 07 e 12, com os experimentos 57 a 61.
 - 2026-12-30 (execução agendada de 30/12, 22:44 UTC): 10 posts lidos, 5 técnicas, experimentos 52 a 56. Entraram: efeito tirado de vídeo gerado em folha transparente (guia 05), cabeça gerada à parte e refino com revisor separado (guia 02), rig 2D em pixel inteiro a partir de uma pose (guia 11) e céu, água e grama 2D com paleta curta no Godot (guia 09). Itens salvos sem post novo; linha do tempo "Seguindo" sem técnica. Vistos nas listas e não abertos: armaduras modulares do After The Wind (2138324565982101508), pipeline de cena do Cos 2a (2138283806004007363), artigo sobre cena 3D com cara de filmagem (IB2OJUBzE273682, 2138314268831625446), baú low-poly no Meshy (NotInYourFeed, 2138372051245334883), artigo de Alex Vega (2138289372940447887).
 - 2026-12-30 (à mão, a pedido do Igor): artigo do condz sobre game feel entrou nos guias 06, 12 e 14, com os experimentos 49 a 51.
 - 2026-12-30 (execução agendada de 29/12, rodada às 13:03 UTC do dia 30): 14 posts lidos, 5 técnicas, experimentos 44 a 48. Entraram: reação do alvo antes da animação do ataque e peso do disparo pelo custo de quem atira (guia 06), amassar guardando o volume (guia 03), pixel art 3D com câmera alinhada à grade (guia 11) e o agente que joga e testa o jogo (guia 01). Itens salvos sem post novo. Cortes vistos nas listas e não abertos, pelo limite de 15 leituras: efeitos 3D abertos do Nagi (2137854143179989061), simulação de rio do Nagi (2138242280821842324), Index-AniSora no Fumi Shingai (2138107778770280886).
