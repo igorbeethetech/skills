@@ -104,6 +104,18 @@ Como conferir: grave um minuto de combate e conte, quadro a quadro, quantos inim
 
 A fonte traz o pedido inteiro, escrito para um agente. Ele não está copiado aqui; leia na fonte e escreva o seu a partir do brief do projeto. Experimento 65. Fontes: https://x.com/Haruk9an/status/2138355644147151158 e https://x.com/nagi_aiwatch/status/2138612310260249012
 
+## Tela que volta toda partida: curta e pulável
+
+Relato de bnd, do roguelite de celular Perpetua (não testado aqui). A animação de vitória levava quase 9 segundos até aparecer o botão de continuar. Na primeira vitória ela emocionava; na décima, ele mesmo batia o dedo na tela para ver se andava mais rápido. Num roguelite essa tela volta a cada partida, então a equipe refez a animação em 5 segundos, com mais impacto, e um toque passou a pular direto para o resultado.
+
+O que tiro daí para qualquer tela que se repete (vitória, derrota, recompensa, subida de nível):
+
+- **Julgue a tela na décima vez, não na primeira.** A comemoração que agrada uma vez vira espera quando volta a cada partida.
+- **Teto de duração e pulo desde o primeiro quadro.** Um toque leva ao resultado final, com a recompensa já entregue; pular nunca pode custar o prêmio.
+- **Menos tempo, mais impacto.** O corte não é só acelerar: o momento forte vem antes e o resto sai.
+
+Como conferir: cronometre do fim da partida até o botão de continuar e jogue dez partidas seguidas. Conte os toques dados na tela antes de o botão aparecer; toque repetido é o sinal de impaciência do relato. O teto de 5 segundos é o número dele, para um jogo de partidas curtas; trate como ponto de partida. A regra de pular sem deixar o jogo preso está em `08-cutscenes.md`. Experimento 67. Fonte: https://x.com/bndthescenes/status/2139127111633805707
+
 ## Dose
 
 - **Gradue pela importância.** Pausa de impacto forte ao acertar a fraqueza do inimigo e quase nula contra resistência: o jogador sente a diferença sem ler número.
@@ -157,3 +169,4 @@ A fonte traz cinco prompts prontos para colar num agente. Não estão copiados a
 - O comando apertado durante a pausa de impacto sai no primeiro quadro livre?
 - Numa luta com muitos acertos, os números de dano deixam o inimigo visível?
 - Algum botão ou efeito de interface atrasa um clique rápido?
+- Uma tela que volta a cada partida mostra o botão de continuar em poucos segundos e pode ser pulada com um toque, sem perder a recompensa?
