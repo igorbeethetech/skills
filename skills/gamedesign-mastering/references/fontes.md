@@ -1,6 +1,6 @@
 # Fontes
 
-Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30 e 31 de dezembro. Para cada fonte, a forma de leitura: texto completo, legenda automática do vídeo, quadros pausados, ou só o trecho devolvido pela busca. Vídeos sem legenda não foram assistidos como vídeo.
+Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30 e 31 de dezembro e em 1º de janeiro de 2027. Para cada fonte, a forma de leitura: texto completo, legenda automática do vídeo, quadros pausados, ou só o trecho devolvido pela busca. Vídeos sem legenda não foram assistidos como vídeo.
 
 ## Posts e artigos do X lidos por inteiro
 
@@ -64,6 +64,11 @@ Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30
 | Harukjan | Pedido completo do BLOOD KING: teto de atacantes, tarefa de quem espera, exército visível intocado, evento de contato único (lidos o começo e as seções do exército e da física, cerca de metade do texto) | https://x.com/Haruk9an/status/2138355644147151158 |
 | Nagi, sobre o BLOOD KING | Resumo do pedido do Harukjan e a leitura de que vale para poucas dezenas de inimigos (texto completo, lido em japonês; vídeo não assistido) | https://x.com/nagi_aiwatch/status/2138612310260249012 |
 | 华林AI (@hualin_ai) | Wet Pixels, skill aberta de pixel art (texto completo, lido em chinês; repositório não lido; outros quatro posts com o mesmo texto vistos só na lista da busca) | https://x.com/hualin_ai/status/2138576124053512196 |
+| bnd | Animação de vitória de quase 9 s refeita em 5 s, com pulo por um toque (texto completo; vídeo de 6 s não assistido; radar de 01/01/2027) | https://x.com/bndthescenes/status/2139127111633805707 |
+| lzhgus | Shiokaze Town: meia-volta no meio do passo com alvo velho do pé, medidas de tornozelo e de sola, revisão antes da correção (artigo completo; imagens e vídeos de comparação não analisados; as partes de referência fixa de render, cabeça por ilustrações e aquecimento de shader ficaram de fora) | https://x.com/lzhgus/status/2139073488791228516 |
+| Ned Eulers | Deepwater Ledger: 109 sprites parados animados por código, lado de origem, viradas e conferências de direção (artigo completo; imagens não analisadas) | https://x.com/nedeulers/status/2139017718686789639 |
+| Nagi, sobre o cais da KANA | Mancha molhada com máscara única por cima de tábuas com veio próprio, mundo contra local (texto completo, lido em japonês; post da KANA e vídeo não abertos) | https://x.com/nagi_aiwatch/status/2138932326927077428 |
+| Nagi, sobre três jogos da OpenAI | Som gerado pensando no corte: silêncio de 1 s, microfone no pedido, arquivos separados, som retirado antes do momento (texto completo, lido em japonês; artigo oficial da OpenAI e jogos não abertos) | https://x.com/nagi_aiwatch/status/2138851704422691093 |
 
 ## Páginas da web lidas por inteiro
 
@@ -108,3 +113,6 @@ Estudo feito em 27 e 28 de dezembro de 2026, com acréscimos do radar do X em 30
 - Kevin Ngo: skill "undoodle", com a lista do que o Claude mais desenha quando pedem um rabisco, para o agente evitar. Não lido: https://x.com/kevin_t_ngo/status/2138621283206394140
 - condz: artigo de 31/12/2026 sobre publicar o primeiro jogo no itch.io e na Steam. Não lido; fica fora dos temas de ofício, mas pode interessar à game-dev-studio: https://x.com/condzxyz/status/2138660965289697571
 - Kaizen: artigo de 31/12/2026 sobre levar um desenho a personagem 3D detalhado. Não lido: https://x.com/kaizenbuild/status/2138637074475471218
+- lzhgus: no mesmo artigo do Shiokaze Town, três técnicas que ficaram de fora pelo limite de cinco por execução: comparar a cena portada com uma referência fixa (mesma câmera, tempo e tamanho) pela diferença média de RGB, que foi de 9,44 para zero; cabeça feita de 13 ilustrações na altura dos olhos, interpoladas por pontos do rosto sobre uma malha rasa; e um desenho de aquecimento num alvo de 1 por 1 pixel para tirar o tranco da primeira aparição dos materiais da noite, medido no tempo de cada quadro. Lido em 01/01/2027: https://x.com/lzhgus/status/2139073488791228516
+- Whatever Fruit Studios: testes verdes com a bicicleta caindo no navegador, porque a física do teste não era a do jogo; voltaram a poucos testes simples e copiaram a física de uma pista que funcionava. Lido em 01/01/2027 e deixado de fora pelo limite de cinco técnicas: https://x.com/WhateverFruitSt/status/2138975171998318747
+- Nagi, sobre as cenas da lauren (@poteto): mexer no entorno antes do protagonista (a grama que deita no pouso, o figo que cai no lugar da folha) e detalhe que aparece aos poucos em vez de saltar. Lido em 01/01/2027 e deixado de fora pelo limite de cinco técnicas: https://x.com/nagi_aiwatch/status/2138838026306629912

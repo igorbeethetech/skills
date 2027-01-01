@@ -27,6 +27,21 @@ Uma textura com vários elementos (faixas de madeira, metal, molduras) reaprovei
 - **Props pequenos:** modelar no Blender e texturizar no gerador com referências do mesmo estilo sai mais barato que gerar o modelo inteiro.
 - **Personagens de fundo:** pular a textura e pintar chapado na engine.
 
+## Marca que atravessa as peças (molhado, sujeira, desgaste)
+
+Relato do Nagi sobre um cais de verão que a KANA montou em Three.js com o Opus 5.6 (lido só o texto do Nagi, em japonês; o post da KANA e o vídeo não foram abertos; não testado aqui). O detalhe que ele aponta: o veio da madeira muda a cada tábua, mas a mancha molhada passa por cima de várias tábuas, como água de balde, que não respeita emenda. Textura repetida por peça denuncia o objeto gerado; uma marca contínua por cima costura as peças.
+
+A ordem que ele sugere:
+
+1. O veio fica por tábua, diferente em cada uma.
+2. A mancha usa uma máscara só, compartilhada pelo cais inteiro.
+3. Antes de qualquer efeito, desenhe na máscara um círculo branco que cruze três tábuas e veja se ele continua inteiro nas emendas.
+4. Só então use a parte branca para escurecer um pouco a cor da madeira e baixar a roughness.
+
+Em objeto fixo, a máscara pode ser lida pela posição no mundo, no plano do chão. Em objeto que se move, como o convés de um barco, leia pelas coordenadas locais do objeto; do contrário, o barco sai e a mancha fica no porto.
+
+Como conferir: o círculo de teste aparece sem degrau nas emendas; ao mover o objeto de lado, a mancha vai junto; com a luz andando, a área molhada brilha diferente da seca. A mesma ideia serve para sujeira, musgo e desgaste. Experimento 70. Fonte: https://x.com/nagi_aiwatch/status/2138932326927077428
+
 ## Compressão para navegador e celular (relato, não testado)
 
 O Whatever Fruit Studios relata um corte de 83% na memória de textura da GPU ao empacotar os GLB de um jogo 3D de navegador para celular com texturas KTX2. O ganho vem do formato, que continua comprimido dentro da GPU; PNG e WebP são descomprimidos ao carregar. A ordem que eles seguem, com a ferramenta glTF Transform:
@@ -54,3 +69,4 @@ No Roblox, texturas de 1024 px são o tamanho seguro e os normal maps seguem o p
 - Um asset novo destoa dos antigos?
 - O material reage à luz quando ela se move?
 - Depois de comprimir, o normal map mostra blocos de perto? A memória de textura caiu de fato, medida na engine?
+- Uma mancha ou marca de desgaste atravessa as emendas sem degrau e acompanha o objeto quando ele se move?

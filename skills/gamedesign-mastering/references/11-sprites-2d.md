@@ -95,6 +95,20 @@ Por onde começar, segundo o relato:
 
 Ele avisa que o código é aberto, mas os assets de exemplo têm direitos próprios: não os ponha no seu jogo. Os endereços estão na fonte; leia cada repositório e a licença antes de instalar. Fonte: https://x.com/nagi_aiwatch/status/2138179147407257761
 
+## Movimento por código para sprite parado
+
+Relato de Ned Eulers, do jogo de pesca Deepwater Ledger (não testado aqui). O aquário tinha 132 espécies e só 23 com ciclo de nado de quatro quadros. Em vez de desenhar uma folha para cada uma das outras 109, a equipe animou a arte parada com código do jogo, em tempo de execução: ondas pequenas pelo corpo e pela cauda nos peixes, asas que flexionam nas raias, movimento perto da parte de baixo do corpo em outros bichos. Ostras e mexilhões ficam presos no lugar, bichos de fundo andam devagar, e os nadadores grandes deslizam em vez de disparar como peixinho.
+
+Os defeitos que apareceram e como foram tratados:
+
+- **Peixe nadando de ré.** Vários sprites originais olhavam para a esquerda e o código de movimento supunha a direita. Eles corrigiram o lado de origem de cada sprite, fizeram o peixe visto de lado terminar a virada antes de seguir no sentido oposto, e giraram os bichos vistos de cima para o rumo em que andam.
+- **Tubarão que inverte depressa ou trava na borda.** Com o tanque cheio, mudaram a forma de o tubarão se comprometer com a virada, limitaram o balanço de desvio e deixaram a batida da cauda mais lenta nos maiores.
+- **Tamanho que se lê.** Uma escala comprimida deixa o tubarão-baleia bem maior que um peixinho sem ocupar o tanque inteiro.
+
+Os números do relato: o primeiro teste rodou 79.200 conferências de direção sem movimento de ré. Na sessão revisada, 72.411 conferências, nenhum deslocamento de ré, nenhuma inversão rápida de tubarão (tinha havido uma) e a maior quase-parada em cerca de 0,12 s, contra 0,70 s antes. Ele avisa que a disposição dos peixes era sorteada, então não é uma medição controlada, e que a equipe também assistiu às gravações: direção certa não prova que o movimento ficou natural.
+
+Como conferir: guarde por sprite o lado para onde a arte olha. A cada quadro, compare o sentido do deslocamento com o lado para onde o sprite aponta e conte os quadros de ré; conte as inversões seguidas em pouco tempo e o maior intervalo quase parado. Guarde a versão anterior para comparar. Experimento 69. Fonte: https://x.com/nedeulers/status/2139017718686789639
+
 ## Outras rotas
 
 - **Sprites desenhados pelo agente:** partes do corpo criadas em separado e animadas com rig, sem modelo de imagem. Relato promocional; teste antes de confiar.
@@ -115,3 +129,4 @@ Ele avisa que o código é aberto, mas os assets de exemplo têm direitos própr
 | Borda e sombra piscam quando a câmera anda numa cena 3D em pixel art | Câmera fora da grade de pixels | Câmera ortográfica alinhada à grade, um pixel por vez |
 | Paredes tortas na cena isométrica | Estrutura deixada para o modelo de imagem | Caixa cinza ortográfica como base |
 | Chão borra ao trocar um móvel | Reenvio da imagem inteira | Placa limpa e camadas por móvel |
+| Sprite anda de ré | A arte olha para um lado e o código supõe o outro | Gravar o lado de origem por sprite e terminar a virada antes de seguir no sentido oposto |

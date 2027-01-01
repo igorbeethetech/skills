@@ -87,6 +87,24 @@ Para cada clipe, imprima:
 
 Marque toda falha. Se a `game-dev-studio` estiver disponível, o `motion_metrics.py` dela mede estalos, fechamento de loop e pé deslizando num GLB.
 
+## Meia-volta no meio do passo
+
+Relato de lzhgus, do Shiokaze Town, um jogo de navegador em Three.js com o corpo da personagem em rig feito no Blender (não testado aqui). O jogador subia um degrau, apertava a direção oposta e uma perna abria muito para o lado. O verificador de colisão continuava verde.
+
+A causa, segundo ele: o pé de apoio e o quadril já tinham virado, mas o pé que estava no ar continuava indo para um alvo de pouso escolhido antes da virada. Na escada, esse alvo velho podia estar no degrau errado.
+
+A correção relatada tem três partes:
+
+1. O pé de apoio fica plantado durante a virada.
+2. O alvo velho do pé no ar é solto cedo, assim que a direção muda.
+3. O alvo novo é escolhido num ponto em que calcanhar e ponta alcançam o mesmo degrau.
+
+Os números dele, de uma reprodução só: no mesmo instante da mesma entrada, a separação lateral dos tornozelos foi de 72,0 cm para 26,1 cm; e os passos de simulação em que a sola atravessava alguma coisa foram de 20 para zero, numa regressão de 3.213 passos. Ele avisa que os números descrevem aquele experimento e que, nas palavras dele, "A passing collision check is not a judgement about natural movement."
+
+Como conferir: grave a mesma entrada (andar, inverter no meio do passo, em piso plano e em escada), na mesma velocidade, antes e depois. Meça a maior separação lateral dos tornozelos e os passos com a sola atravessando o chão. Depois assista de mais de um ângulo e olhe quadril, joelhos, roupa e contato do pé juntos.
+
+Do mesmo artigo, o jeito de trabalhar com o agente: primeiro uma rodada só de revisão, sem mudar código, que reproduz o defeito com comando normal de jogador, mostra os quadros e separa fato de hipótese; depois um agente faz uma mudança isolada e outro revisa a mesma gravação. As comparações reprovadas ficam guardadas. A fonte traz o pedido de revisão escrito para o agente; ele não está copiado aqui. Experimento 68. Fonte: https://x.com/lzhgus/status/2139073488791228516
+
 ## Exportação
 
 - Exporte os clipes como faixas NLA. Num caso relatado, o exportador FBX do Blender 5 descartou as animações em silêncio até isso ser feito.
@@ -109,3 +127,4 @@ Marque toda falha. Se a `game-dev-studio` estiver disponível, o `motion_metrics
 | Animação nova piorou e não há como comparar | A antiga foi sobrescrita | Guardar a antiga e alternar por uma chave no jogo |
 | Vídeo de referência anda pela tela | Prompt sem trava de câmera e de posição | Regras de prompt acima |
 | Membro sai do quadro no vídeo | Pose inicial perto da borda | Primeiro quadro seguro |
+| Perna abre para o lado ao inverter a direção no meio do passo, mais ainda em escada | O pé no ar segue um alvo de pouso escolhido antes da virada | Soltar o alvo velho cedo e escolher outro em que o pé inteiro caiba no mesmo degrau; medir a separação lateral dos tornozelos |

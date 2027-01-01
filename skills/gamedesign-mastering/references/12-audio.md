@@ -43,6 +43,17 @@ Dos cartões de game feel do Artun (não testado aqui):
 
 Fonte: https://x.com/boilerplatedev/status/2138417351036985623
 
+## Gerar o som já pensando no corte
+
+Relato do Nagi sobre três jogos 3D de navegador publicados pela OpenAI (Razorline, Weightless e Afterlight), em que o modelo escreveu os pedidos para o gerador de som, ouviu o resultado e pediu de novo (lido o texto do Nagi, em japonês; o artigo oficial da OpenAI e os jogos não foram abertos; não testado aqui). Quatro ideias que não dependem do modelo usado:
+
+- **Um segundo de silêncio como linha de corte.** Ao gerar chuva e trovão no mesmo arquivo, o pedido manda deixar um segundo sem som entre os dois. O corte cai no silêncio e a chuva sai limpa para tocar em loop.
+- **Dizer onde está o microfone.** O motor do robô saiu quase mudo na primeira vez. O pedido seguinte pôs o microfone ao lado do motor e resolveu. Do som aprovado, 5 segundos foram recortados e ligados a dois ventiladores, com tom e volume acompanhando o empuxo.
+- **Som que precisa parar sozinho nasce em arquivo separado.** A respiração ficou fora do arquivo de vento e chuva. Assim dá para prender o fôlego só na passagem pelo arco de pedra.
+- **Tirar som antes do momento.** Numa música de 96 segundos, o trecho em que o som some foi casado com o instante em que a água cai. É o silêncio como efeito, da seção "Som como direção", com o ponto marcado na tela.
+
+O teste que o Nagi propõe para qualquer jogo: vento, trovão e respiração em três arquivos; parar a respiração só na passagem estreita; baixar o vento meio segundo antes e meio segundo depois do trovão e comparar com a versão sem baixar. O critério dele: de olhos fechados, dá para dizer o que acabou de acontecer? Experimento 71. Fonte: https://x.com/nagi_aiwatch/status/2138851704422691093
+
 ## O que ainda falta estudar
 
 - Mixagem e volume relativo entre música, efeitos e voz, além do alvo geral de volume acima.
